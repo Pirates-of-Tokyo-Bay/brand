@@ -39,7 +39,6 @@
         "url": "https://www.piratesoftokyobay.com/group-management-kit",
         "priceCurrency": "JPY",
         "price": "32000",
-        "priceValidUntil": "2026-12-31",
         "availability": "https://schema.org/InStock",
         "shippingDetails": {
           "@type": "OfferShippingDetails",
@@ -81,15 +80,15 @@
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "Who is the Improv Group Management Kit for?",
+          "name": "Who is this for?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "This is a kit to help leaders or admins of improv groups."
+            "text": "This is a kit to help leaders (or admins) of improv groups."
           }
         },
         {
           "@type": "Question",
-          "name": "Why should my group use the Management Kit?",
+          "name": "Why should my group use this?",
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "This kit was designed and improved over twenty years by the Pirates of Tokyo Bay and Pirates of the Dotombori. It has helped keep the groups informed, invested and engaged."
@@ -97,18 +96,18 @@
         },
         {
           "@type": "Question",
-          "name": "How do I know the Management Kit will be helpful?",
+          "name": "How do I know it will be helpful?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The spreadsheets and documents in this kit are a starting point for organizing your group and centralizing information. It will be truly helpful as you use, adjust and update the documents over time."
+            "text": "The spreadsheets and documents in this kit are to be a starting point for organizing your group and centralizing information. But it will be truly helpful as you use, adjust and update the documents as you use them."
           }
         },
         {
           "@type": "Question",
-          "name": "What if I have a question or need help with the Management Kit?",
+          "name": "What if I have a question or need help?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "We almost anticipate you will need help to use this kit to its fullest. If or when that is the case, just email us and we will be happy to help."
+            "text": "We almost anticipate you will need help to use this kit to its fullest. If (or when) that is the case, just email us and we will be happy to help."
           }
         }
       ]

@@ -5,6 +5,7 @@ pasted into Squarespace until the page it belongs to is live again.
 
 | File | Page | Why it is parked | Before you use it |
 |---|---|---|---|
+| `audition-info.json` | `/audition-info` | The page returns 404 as of 2026-12-02. Auditions now live at `/auditions-signup` (`/auditions` 302s there), whose schema is in `../auditions-signup.json`. | Only if `/audition-info` comes back. Check every date against the next audition first. |
 | `university.json` | `/university` | The page is paused. `/university` and `/improv-university` both 302 to `/info`, so there is no page for this markup to live on. | Un-pause the page first. Then check every date and price against the real cohort. |
 
 ## Note on `university.json`

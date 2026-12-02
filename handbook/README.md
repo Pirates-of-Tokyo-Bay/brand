@@ -6,7 +6,7 @@ to point at a link than to explain it again.
 
 | File | Language |
 |---|---|
-| [`onboarding-bilingual.md`](onboarding-bilingual.md) | Japanese and English side by side. This is the one we give new members. |
+| [`onboarding-ja-en.md`](onboarding-ja-en.md) | Japanese and English side by side. This is the one we give new members. |
 | [`onboarding-en.md`](onboarding-en.md) | English only |
 | [`onboarding-ja.md`](onboarding-ja.md) | 日本語のみ |
 

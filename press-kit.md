@@ -6,6 +6,10 @@ it without asking. If you need something that is not here, email
 
 Machine-readable version of these facts: [`brand.json`](brand.json).
 
+The designed 2027 media kit (A4 PDF) is on our site:
+[日本語](https://www.piratesoftokyobay.com/s/potb-media-kit-2027-ja.pdf) /
+[English](https://www.piratesoftokyobay.com/s/potb-media-kit-2027-en.pdf).
+
 ---
 
 ## Who we are / 団体概要
@@ -25,6 +29,7 @@ Japan, and share the stage with visiting improvisers from around the world.
 | Shows / 公演 | Monthly, Sunday evenings |
 | Ticket / チケット | 2,500円（1ドリンク付）/ 2,500 yen, first drink free |
 | Structure | Volunteer, non-profit, international cast |
+| Cast / キャスト | 31 performers from around the world / 世界各国出身の31名 |
 | Contact | info@japancomedy.com |
 
 > **Please do not use the word "bilingual" or「バイリンガル」.**

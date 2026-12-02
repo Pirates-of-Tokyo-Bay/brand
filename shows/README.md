@@ -282,13 +282,13 @@ Our roster file is not in this repository at all, for the same reason. See
 ## Show ledger
 
 [`show-ledger.csv`](show-ledger.csv) is the count behind the "500+ shows" figure
-in [`brand.json`](../brand.json). One row per show or per month of shows, 209
+in [`brand.json`](../brand.json). One row per show or per month of shows, 213
 rows. It records **that** a show happened, not how it did.
 
 | show_type | rows | what it covers |
 |---|---:|---|
-| `main_monthly` | 137 | months with a main monthly show, 2011 to 2026 |
-| `international_or_other` | 44 | overseas tours, festivals and one-off gigs, with the place |
+| `main_monthly` | 140 | months with a main monthly show, 2011 to 2026 |
+| `international_or_other` | 45 | overseas tours, festivals and one-off gigs, with the place |
 | `english_only` | 12 | extra English-only monthly shows, 2013 to 2015 |
 | `japanese_only` | 16 | extra Japanese-only monthly shows, 2013 to 2015 |
 
@@ -300,11 +300,13 @@ Two gaps worth knowing. 2021 has no rows because no shows were sold that year.
 Some 2016 months are missing because the source figures were lost to spreadsheet
 errors before this file was made, so absence here does not always mean no show.
 
-## show-history.csv is current to #169
+## show-history.csv is current to #172
 
-Shows #154 to #169 (2025-04 to 2026-08) were added from the group's working set
-list sheet, so the game, language and type columns are complete. The file now
-covers #76 to #169 with no gaps and no blank rows.
+Shows #154 to #169 (2025-04 to 2026-08) were added in September 2026 and #170 to
+#172 (2026-09 to 2026-11, the last shows of 2026) in December 2026, all from the
+group's working set list sheet, so the game, language and type columns are
+complete. The file now covers #76 to #172 with no gaps and no blank rows. There
+was no December show in 2026.
 
 The published schema drops the "Players" column that the working sheet keeps per
 game slot, matching what was already published for #76 to #153.

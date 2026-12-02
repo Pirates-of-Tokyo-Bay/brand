@@ -1,19 +1,19 @@
 [
   {
     "slug": "/schedule",
-    "seoTitle": "公演スケジュール (東京・恵比寿) | Improv Comedy Schedule",
-    "seoDescription": "【2026年最新】東京・恵比寿（渋谷から1駅）で毎月開催される即興コメディ公演のスケジュール。日本語と英語が飛び交うエキサイティングなステージ。チケットには1ドリンク付き！ Upcoming show dates for Tokyo's premier English & Japanese improv comedy group. Monthly shows in Ebisu (1 stop from Shibuya). 1st drink free!",
+    "seoTitle": "公演スケジュール (東京・恵比寿) | Improv Comedy Schedule | Pirates of Tokyo Bay",
+    "seoDescription": "【2027年最新】東京・恵比寿（渋谷から1駅）で毎月開催される即興コメディ公演のスケジュール。日本語と英語が飛び交うエキサイティングなステージ。チケットには1ドリンク付き！ Upcoming show dates for Tokyo's premier English & Japanese improv comedy group. Monthly shows in Ebisu (1 stop from Shibuya). 1st drink free!",
     "schemaFile": "schema/schedule.json",
     "nodeTypes": [
       "BreadcrumbList",
-      "Event",
       "PerformingGroup",
-      "Place"
+      "WebPage",
+      "WebSite"
     ]
   },
   {
     "slug": "/shows",
-    "seoTitle": "日本語と英語の即興コメディ公演 (恵比寿) | Tokyo Improv Comedy Show",
+    "seoTitle": "日本語と英語の即興コメディ公演 (恵比寿) | Tokyo Improv Comedy Show | Pirates of Tokyo Bay",
     "seoDescription": "【1ドリンク付】恵比寿駅から徒歩3分の日本語と英語の即興コメディ。 Looking for comedy clubs near you? Catch English & Japanese improv live at What the Dickens!, just a 3-minute walk from Ebisu Station (1 stop from Shibuya). 1st drink free!",
     "schemaFile": "schema/shows.json",
     "nodeTypes": [
@@ -22,12 +22,14 @@
       "FAQPage",
       "PerformingGroup",
       "Place",
-      "VideoObject"
+      "VideoObject",
+      "WebPage",
+      "WebSite"
     ]
   },
   {
     "slug": "/business",
-    "seoTitle": "チームビルディング・コミュニケーション研修 東京 | インプロ体験型企業研修 | Corporate Training",
+    "seoTitle": "チームビルディング・コミュニケーション研修 東京 | インプロ体験型企業研修 | Corporate Training | Pirates of Tokyo Bay",
     "seoDescription": "東京でのチームビルディング研修ならパイレーツ・オブ・東京湾。即興コメディの手法を活用した企業研修。心理的安全性、コミュニケーション力、対応力を劇的に強化します。日本語・英語対応可能。恵比寿で毎月公演中（1ドリンク付）。English & Japanese improv-based corporate training in Tokyo. We boost team building, psychological safety & communication. Monthly shows in Ebisu (1st drink free).",
     "schemaFile": "schema/business.json",
     "nodeTypes": [
@@ -38,7 +40,7 @@
   },
   {
     "slug": "/private-shows",
-    "seoTitle": "出張公演・学校公演・イベント余興 (東京) | Private Shows and Events",
+    "seoTitle": "出張公演・学校公演・イベント余興 (東京) | Private Shows and Events | Pirates of Tokyo Bay",
     "seoDescription": "企業パーティー、学校公演、イベント余興など、ご希望の場所へ出張公演いたします。日本語と英語の即興コメディで会場を盛り上げます。恵比寿で毎月公演中（1ドリンク付）。 Hire us for private parties, school events & corporate entertainment in Tokyo. Custom English & Japanese improv shows. Monthly shows in Ebisu (1st drink free).",
     "schemaFile": "schema/private-shows.json",
     "nodeTypes": [
@@ -48,8 +50,8 @@
   },
   {
     "slug": "/info",
-    "seoTitle": "団体情報 / About Us",
-    "seoDescription": "パイレーツ・オブ・東京湾は日本で唯一、日本語と英語を交えながら台本なしの即興でお笑いを披露しているコメディグループ。毎月公演しているお笑いライブは東京・恵比寿で。Tokyo's only English & Japanese improv comedy group. Monthly shows in Ebisu. (1st drink free!)",
+    "seoTitle": "恵比寿のお笑いライブ | Live Comedy Shows in Ebisu, Tokyo | Pirates of Tokyo Bay",
+    "seoDescription": "恵比寿駅から徒歩3分、2010年から続く毎月のお笑いライブ！日本語と英語の即興コメディ、チケット2,500円（1ドリンク付）。Looking for a comedy show near you? English & Japanese improv comedy since 2010, every month in Ebisu, Tokyo. 1st drink free!",
     "schemaFile": "schema/info.json",
     "nodeTypes": [
       "BreadcrumbList",
@@ -58,7 +60,7 @@
   },
   {
     "slug": "/about",
-    "seoTitle": "団体概要・活動実績 | About Us",
+    "seoTitle": "団体概要・活動実績 | About Us | Pirates of Tokyo Bay",
     "seoDescription": "東京・恵比寿で活動する、日本語と英語の即興コメディ劇団。公演情報や企業研修、メンバー紹介はこちら。毎月公演（1ドリンク付）。 Tokyo's premier English & Japanese improv comedy group. Monthly shows in Ebisu (1st drink free), corporate training & cast bios.",
     "schemaFile": "schema/about.json",
     "nodeTypes": [
@@ -68,8 +70,8 @@
   },
   {
     "slug": "/live-comedy",
-    "seoTitle": "日本語と英語の即興コメディ (恵比寿) | Japanese and English Improv Show",
-    "seoDescription": "東京・恵比寿で毎月開催！台本なし、打ち合わせなしの即興コメディ。日本語と英語が飛び交うエキサイティングなライブです。1ドリンク付！ Enjoy unscripted comedy in Ebisu (1 stop from Shibuya). A high-energy English & Japanese improv show. 1st drink free!",
+    "seoTitle": "日本語と英語のお笑いライブ・即興コメディ (恵比寿) | Japanese and English Improv Show | Pirates of Tokyo Bay",
+    "seoDescription": "日本語と英語が飛び交うお笑いライブを恵比寿で毎月開催！台本なし・予測不能の即興コメディ（インプロ）。英語がわからなくても楽しめます。1ドリンク付！ Enjoy unscripted comedy in Ebisu (1 stop from Shibuya). A high-energy English & Japanese improv show. 1st drink free!",
     "schemaFile": "schema/live-comedy.json",
     "nodeTypes": [
       "BreadcrumbList",
@@ -77,13 +79,13 @@
     ]
   },
   {
-    "slug": "/audition-info",
-    "seoTitle": "オーディション情報 | Audition Info",
-    "seoDescription": "東京・恵比寿で活動する日本語と英語の即興コメディ劇団「パイレーツ・オブ・東京湾」のオーディション概要。募集要項や参加条件などの詳細はこちら。毎月公演（1ドリンク付）。 Learn about auditioning for Tokyo's premier English & Japanese improv group. Monthly shows in Ebisu (1st drink free).",
-    "schemaFile": "schema/audition-info.json",
+    "slug": "/auditions-signup",
+    "seoTitle": "オーディション開催通知の登録 | Audition Alerts & Signup | Pirates of Tokyo Bay",
+    "seoDescription": "次回のオーディション開催が決まり次第、メールでお知らせします。登録はこちらから。恵比寿で毎月公演（1ドリンク付）。 Sign up to be notified when our next English & Japanese improv auditions are scheduled. Monthly shows in Ebisu (1st drink free).",
+    "schemaFile": "schema/auditions-signup.json",
     "nodeTypes": [
       "BreadcrumbList",
-      "Event"
+      "ContactPage"
     ]
   },
   {
@@ -94,7 +96,7 @@
   },
   {
     "slug": "/training",
-    "seoTitle": "企業研修・チームビルディング | Corporate Training & Team Building",
+    "seoTitle": "企業研修・チームビルディング | Corporate Training & Team Building | Pirates of Tokyo Bay",
     "seoDescription": "即興コメディの手法を用いた企業研修。心理的安全性・コミュニケーション力・対応力を劇的に向上。恵比寿で毎月公演中（1ドリンク付）。 Improv-based corporate training in Tokyo. We boost psychological safety, communication & adaptability. English & Japanese. Monthly shows in Ebisu (1st drink free).",
     "schemaFile": "schema/training.json",
     "nodeTypes": [
@@ -111,7 +113,7 @@
   },
   {
     "slug": "/linestamps",
-    "seoTitle": "LINEスタンプ・キツネくん | Kitsune LINE Stickers",
+    "seoTitle": "LINEスタンプ・キツネくん | Kitsune LINE Stickers | Pirates of Tokyo Bay",
     "seoDescription": "パイレーツ・オブ・東京湾の公式マスコット「キツネくん」がLINEスタンプに！日常会話で使える可愛いデザインです。恵比寿で毎月公演中（1ドリンク付）。Official LINE stickers from Tokyo's English & Japanese improv comedy group. Monthly shows in Ebisu (1st drink free).",
     "schemaFile": "schema/linestamps.json",
     "nodeTypes": [
@@ -121,8 +123,8 @@
   },
   {
     "slug": "/giftcard",
-    "seoTitle": "ギフトカード・プレゼント | Gift Cards",
-    "seoDescription": "",
+    "seoTitle": "ギフトカード・プレゼント | Gift Cards | Pirates of Tokyo Bay",
+    "seoDescription": "笑いのプレゼントを贈ろう！東京・恵比寿の即興コメディ公演で使える公式ギフトカード。誕生日や記念日に最適です。1ドリンク付！ Give the gift of laughter! Official gift cards for Pirates of Tokyo Bay English & Japanese improv shows in Ebisu. 1st drink free!",
     "schemaFile": "schema/giftcard.json",
     "nodeTypes": [
       "BreadcrumbList",
@@ -137,7 +139,7 @@
   },
   {
     "slug": "/faq",
-    "seoTitle": "よくあるご質問 / FAQ",
+    "seoTitle": "よくあるご質問 / FAQ | Pirates of Tokyo Bay",
     "seoDescription": "パイレーツ・オブ・東京湾についてよくあるご質問。チケット購入(1ドリンク無料！)、恵比寿での公演、企業研修について。Find answers about tickets (1st drink free!), our English & Japanese improv shows in Ebisu, and corporate workshops.",
     "schemaFile": "schema/faq.json",
     "nodeTypes": [
@@ -147,7 +149,7 @@
   },
   {
     "slug": "/media",
-    "seoTitle": "メディア・プレスキット / Media and Press Kit",
+    "seoTitle": "メディア・プレスキット / Media and Press Kit | Pirates of Tokyo Bay",
     "seoDescription": "パイレーツ・オブ・東京湾のロゴ、高画質写真、活動実績を掲載。取材のお問い合わせはこちら。恵比寿で毎月公演中（1ドリンク付）。Official logos & press photos for Tokyo's English & Japanese improv comedy group. Monthly shows in Ebisu (1st drink free).",
     "schemaFile": "schema/media.json",
     "nodeTypes": [
@@ -157,7 +159,7 @@
   },
   {
     "slug": "/blog",
-    "seoTitle": "インプロ・コメディブログ / Improv and Comedy Blog",
+    "seoTitle": "インプロ・コメディブログ / Improv and Comedy Blog | Pirates of Tokyo Bay",
     "seoDescription": "東京・恵比寿の即興コメディシーン、活動報告、メンバー紹介、海外公演の様子などを綴ったブログです。最新のお笑い情報をチェック！毎月公演（1ドリンク付）。 Behind-the-scenes stories, improv tips & updates from the English & Japanese comedy scene in Ebisu, Tokyo. Monthly shows (1st drink free).",
     "schemaFile": "schema/blog.json",
     "nodeTypes": [
@@ -168,7 +170,7 @@
   },
   {
     "slug": "/sponsors",
-    "seoTitle": "スポンサー募集 / Sponsorship Opportunities | Tokyo Improv",
+    "seoTitle": "スポンサー募集 / Sponsorship Opportunities | Tokyo Improv | Pirates of Tokyo Bay",
     "seoDescription": "「パイレーツ・オブ・東京湾」ではスポンサー様を随時募集しています。日本語と英語のショーを通じて、東京の国際的なオーディエンスにリーチしませんか？恵比寿で毎月公演（1ドリンク付）。 Reach a multicultural audience in Tokyo. Partner with our English & Japanese improv comedy group. Monthly shows in Ebisu (1st drink free).",
     "schemaFile": "schema/sponsors.json",
     "nodeTypes": [
@@ -178,8 +180,8 @@
   },
   {
     "slug": "/friends",
-    "seoTitle": "東京の演劇・コメディ仲間たち | Tokyo Theatre & Comedy Friends",
-    "seoDescription": "東京で活躍する演劇・コメディグループをご紹介。恵比寿で毎月開催のEnglish & Japanese即興コメディと一緒に、東京のパフォーミングアーツを楽しもう！1ドリンク付。Meet our friends in Tokyo's performing arts scene — from theatre to stand-up to improv. 1st drink free at our Ebisu shows!",
+    "seoTitle": "東京の演劇・コメディ仲間たち | Tokyo Theatre & Comedy Friends | Pirates of Tokyo Bay",
+    "seoDescription": "東京で活躍する演劇・コメディグループをご紹介。恵比寿で毎月開催のEnglish & Japanese即興コメディと一緒に、東京のパフォーミングアーツを楽しもう！1ドリンク付。Meet our friends in Tokyo's performing arts scene, from theatre to stand-up to improv. 1st drink free at our Ebisu shows!",
     "schemaFile": "schema/friends.json",
     "nodeTypes": [
       "BreadcrumbList",
@@ -188,7 +190,7 @@
   },
   {
     "slug": "/guests",
-    "seoTitle": "ゲストパフォーマー (東京・恵比寿) | Guest Performers",
+    "seoTitle": "ゲストパフォーマー (東京・恵比寿) | Guest Performers | Pirates of Tokyo Bay",
     "seoDescription": "2010年から世界中のインプロパフォーマーが恵比寿のステージに参加。English & Japanese improv guest performers from around the world at What the Dickens!, Ebisu. 1st drink free!",
     "schemaFile": "schema/guests.json",
     "nodeTypes": [
@@ -198,7 +200,7 @@
   },
   {
     "slug": "/contact",
-    "seoTitle": "お問い合わせ・出演依頼 | Contact Us",
+    "seoTitle": "お問い合わせ・出演依頼 | Contact Us | Pirates of Tokyo Bay",
     "seoDescription": "パイレーツ・オブ・東京湾へのお問い合わせ。出演依頼、取材、オーディション等。恵比寿で毎月公演（1ドリンク付）。 Contact Tokyo's English & Japanese improv group. Monthly shows in Ebisu (1st drink free).",
     "schemaFile": "schema/contact.json",
     "nodeTypes": [
@@ -208,7 +210,7 @@
   },
   {
     "slug": "/improv-resources",
-    "seoTitle": "Improv Group Management Resources & Workshops",
+    "seoTitle": "Improv Group Management Resources & Workshops | Pirates of Tokyo Bay",
     "seoDescription": "Professional management tools for English & Japanese improv groups. Refined in Ebisu, our kit and workshops help leaders streamline troupe operations. Join us for a show - 1st drink free!",
     "schemaFile": "schema/improv-resources.json",
     "nodeTypes": [
@@ -219,8 +221,8 @@
   },
   {
     "slug": "/framework",
-    "seoTitle": "Improv Group Management Resources & Workshops",
-    "seoDescription": "Professional management tools for English & Japanese improv groups. Refined in Ebisu, our kit and workshops help leaders streamline troupe operations. Join us for a show - 1st drink free!",
+    "seoTitle": "Improv Leadership and Management Workshop | Pirates of Tokyo Bay",
+    "seoDescription": "3-hour online masterclass for improv leaders. Learn organizational systems from Mike Staffa, founder of the Pirates of Tokyo Bay. English & Japanese improv shows in Ebisu (1st drink free). ※本ワークショップは英語のみでの実施となります。",
     "schemaFile": "schema/framework.json",
     "nodeTypes": [
       "BreadcrumbList",
@@ -229,8 +231,8 @@
   },
   {
     "slug": "/group-management-kit",
-    "seoTitle": "Improv Group Management Resources & Workshops",
-    "seoDescription": "Professional management tools for English & Japanese improv groups. Refined in Ebisu, our kit and workshops help leaders streamline troupe operations. Join us for a show - 1st drink free!",
+    "seoTitle": "即興劇団の運営キット | Improv Group Management Kit | Pirates of Tokyo Bay",
+    "seoDescription": "即興コメディ劇団の運営テンプレート集。Mike Staffa (POTB)監修。Essential admin templates by Mike Staffa for running a successful improv group. Built by our English & Japanese comedy crew in Ebisu. Come to a show, 1st drink free!",
     "schemaFile": "schema/group-management-kit.json",
     "nodeTypes": [
       "BreadcrumbList",

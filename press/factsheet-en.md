@@ -2,6 +2,8 @@
 
 Last updated: August 2026 | PDF version available from /press and /media
 
+> **This is the August 2026 edition, kept for the record.** Cast size, rankings and dates have changed since. The current media kit (2027) is at https://www.piratesoftokyobay.com/media
+
 Laughter beyond the language barrier. English and Japanese improv comedy in Tokyo.
 
 ## The Basics

@@ -17,9 +17,9 @@ facts, versioned structured data, and real production data.
 |---|---|
 | [`brand.json`](brand.json) | Every brand fact in one machine-readable file. Names, colors, font, venue, ticket price, and the phrasing rules below. Start here if you are building something. |
 | [`press-kit.md`](press-kit.md) | For journalists, venues and partners. MC scripts in both languages, show length, technical needs, venue address, awards, logo links. Copy any of it. |
-| [`press/`](press/) | One-page media fact sheets, August 2026: [日本語](press/factsheet-ja.md) / [English](press/factsheet-en.md), with print-ready A4 PDFs. |
+| [`press/`](press/) | The 2027 media kit is on [/media](https://www.piratesoftokyobay.com/media) ([日本語 PDF](https://www.piratesoftokyobay.com/s/potb-media-kit-2027-ja.pdf) / [English PDF](https://www.piratesoftokyobay.com/s/potb-media-kit-2027-en.pdf)). This folder keeps the August 2026 one-page fact sheets: [日本語](press/factsheet-ja.md) / [English](press/factsheet-en.md). |
 | [`schema/`](schema/) | The JSON-LD we inject into Squarespace, one file per page, under version control. |
-| [`shows/`](shows/) | 147 improv formats with language, cast size and how often we have actually played each one. Plus 78 shows of set list history. |
+| [`shows/`](shows/) | 147 improv formats with language, cast size and how often we have actually played each one. Plus 97 shows of set list history (#76 to #172, 2015 to 2026). |
 | [`handbook/`](handbook/) | Cast onboarding manual, including our framework for performing to a mixed-language room. |
 | [`tools/`](tools/) | `assigner.py`, the script that builds our set lists. |
 | [`scripts/`](scripts/) | `audit-schema.py`, which checks the schema files against our house rules. |

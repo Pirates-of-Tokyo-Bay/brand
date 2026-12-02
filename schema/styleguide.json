@@ -11,19 +11,13 @@
         "@type": "PerformingGroup",
         "@id": "https://www.piratesoftokyobay.com/#organization",
         "name": "Pirates of Tokyo Bay",
-        "alternateName": "パイレーツ・オブ・東京湾",
         "url": "https://www.piratesoftokyobay.com",
-        "foundingDate": "2010",
-        "award": "Peatix Community Award 2026: Creative Arts Community (クリエイティブ・アートコミュニティ賞)",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://static1.squarespace.com/static/51486988e4b0d1d31cb2d343/t/696ac500bc0e3720725145ae/1768604929009/pirates-of-tokyo-bay-logo-icon.jpeg"
-        },
         "sameAs": [
           "https://en.wikipedia.org/wiki/Pirates_of_Tokyo_Bay",
           "https://ja.wikipedia.org/wiki/パイレーツ・オブ・東京湾",
           "https://www.wikidata.org/wiki/Q138448067",
           "https://www.crunchbase.com/organization/pirates-of-tokyo-bay",
+          "https://improvarchive.org/companies/pirates-of-tokyo-bay",
           "https://maps.google.com/?cid=6581378796342356083",
           "https://maps.apple.com/place?place-id=I6FAE78A432E15B60",
           "https://github.com/Pirates-of-Tokyo-Bay",
@@ -52,7 +46,6 @@
     },
     {
       "@type": "BreadcrumbList",
-      "@id": "https://www.piratesoftokyobay.com/styleguide#breadcrumb",
       "itemListElement": [
         {
           "@type": "ListItem",

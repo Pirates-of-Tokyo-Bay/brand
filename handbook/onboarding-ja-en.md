@@ -159,8 +159,8 @@ Got Your Back applies to language too. If a fellow Pirate is struggling in their
   Banned: never describe the group with the word 「バイリンガル」 or "Bilingual" in any post, flyer, or conversation. Always use the approved strings above.
 - なぜ禁止？：以前は使っていましたが、「両方の言語がわからないと楽しめない」という印象をお客様に与えるためやめました。「日本語＆英語」なら、どちらか一方でも楽しめることが伝わります。
   Why: we used to use it, but it made guests think they need both languages to enjoy the show. "Japanese & English" tells people that either language is enough.
-- 引用できる実績：Peatixコミュニティアワード2026「クリエイティブ・アートコミュニティ賞」受賞（全国250以上のコミュニティから選出）、TripAdvisor 渋谷の劇場・コンサート第4位、2010年から活動。
-  Proof points you may cite: Winner of the Peatix Community Award 2026 (Creative Arts Community, selected from over 250 communities), TripAdvisor #4 Theater & Concerts in Shibuya, performing since 2010.
+- 引用できる実績：Peatixコミュニティアワード2026「クリエイティブ・アートコミュニティ賞」受賞（全国250以上のコミュニティから選出）、TripAdvisor 渋谷の劇場・コンサート第3位、2010年から活動。
+  Proof points you may cite: Winner of the Peatix Community Award 2026 (Creative Arts Community, selected from over 250 communities), TripAdvisor #3 Theater & Concerts in Shibuya, performing since 2010.
 
 ## 投稿のルール / Posting Rules
 
