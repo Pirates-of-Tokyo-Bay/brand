@@ -12,13 +12,14 @@
         "url": "https://www.piratesoftokyobay.com",
         "logo": {
           "@type": "ImageObject",
-          "url": "https://static1.squarespace.com/static/51486988e4b0d1d31cb2d343/t/696ac500bc0e3720725145ae/1768604929009/pirates-of-tokyo-bay-logo-icon.jpeg"
+          "url": "https://images.squarespace-cdn.com/content/v1/51486988e4b0d1d31cb2d343/41ebe265-e984-424c-9836-508c0ff58ec4/pirates-of-tokyo-bay-english-japanese-improv-comedy-tokyo-logo.png"
         },
         "sameAs": [
           "https://en.wikipedia.org/wiki/Pirates_of_Tokyo_Bay",
           "https://ja.wikipedia.org/wiki/パイレーツ・オブ・東京湾",
           "https://www.wikidata.org/wiki/Q138448067",
           "https://www.crunchbase.com/organization/pirates-of-tokyo-bay",
+          "https://improvarchive.org/companies/pirates-of-tokyo-bay",
           "https://maps.google.com/?cid=6581378796342356083",
           "https://maps.apple.com/place?place-id=I6FAE78A432E15B60",
           "https://github.com/Pirates-of-Tokyo-Bay",
@@ -44,8 +45,8 @@
         "@type": "GeoCircle",
         "geoMidpoint": {
           "@type": "GeoCoordinates",
-          "latitude": 35.6479,
-          "longitude": 139.7078
+          "latitude": 35.6476401,
+          "longitude": 139.7079652
         },
         "geoRadius": "50000"
       },

@@ -34,7 +34,7 @@ other way around.
 | File | Page |
 |---|---|
 | `about.json` | `/about` |
-| `audition-info.json` | `/audition-info` |
+| `auditions-signup.json` | `/auditions-signup` (`/auditions` redirects here) |
 | `blog.json` | `/blog` |
 | `business.json` | `/business` |
 | `contact.json` | `/contact` |

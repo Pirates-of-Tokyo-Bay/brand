@@ -8,16 +8,33 @@
       "alternateName": "パイレーツ・オブ・東京湾",
       "url": "https://www.piratesoftokyobay.com",
       "foundingDate": "2010",
-      "award": "Peatix Community Award 2026: Creative Arts Community (クリエイティブ・アートコミュニティ賞)",
+      "award": "Peatixコミュニティアワード2026「クリエイティブ・アートコミュニティ賞」受賞 / Peatix Community Award 2026: Creative Arts Community",
+      "member": {
+        "@type": "Person",
+        "name": "林大介 Daisuke Hayashi",
+        "memberOf": [
+          {
+            "@type": "Organization",
+            "name": "エンプティ・ステージ The Empty Stage",
+            "url": "https://the-empty-stage.jp/"
+          },
+          {
+            "@type": "Organization",
+            "name": "吉本興業株式会社 Yoshimoto Kogyo",
+            "url": "https://www.yoshimoto.co.jp/"
+          }
+        ]
+      },
       "logo": {
         "@type": "ImageObject",
-        "url": "https://static1.squarespace.com/static/51486988e4b0d1d31cb2d343/t/696ac500bc0e3720725145ae/1768604929009/pirates-of-tokyo-bay-logo-icon.jpeg"
+        "url": "https://images.squarespace-cdn.com/content/v1/51486988e4b0d1d31cb2d343/41ebe265-e984-424c-9836-508c0ff58ec4/pirates-of-tokyo-bay-english-japanese-improv-comedy-tokyo-logo.png"
       },
       "sameAs": [
         "https://en.wikipedia.org/wiki/Pirates_of_Tokyo_Bay",
         "https://ja.wikipedia.org/wiki/パイレーツ・オブ・東京湾",
         "https://www.wikidata.org/wiki/Q138448067",
         "https://www.crunchbase.com/organization/pirates-of-tokyo-bay",
+        "https://improvarchive.org/companies/pirates-of-tokyo-bay",
         "https://maps.google.com/?cid=6581378796342356083",
         "https://maps.apple.com/place?place-id=I6FAE78A432E15B60",
         "https://github.com/Pirates-of-Tokyo-Bay",
@@ -36,21 +53,58 @@
       ]
     },
     {
+      "@type": "WebSite",
+      "@id": "https://www.piratesoftokyobay.com/#website",
+      "url": "https://www.piratesoftokyobay.com",
+      "name": "パイレーツ・オブ・東京湾",
+      "alternateName": "Pirates of Tokyo Bay",
+      "publisher": {
+        "@id": "https://www.piratesoftokyobay.com/#organization"
+      },
+      "inLanguage": [
+        "ja",
+        "en"
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.piratesoftokyobay.com/shows#webpage",
+      "url": "https://www.piratesoftokyobay.com/shows",
+      "name": "日本語と英語の即興コメディ公演 (恵比寿) | Tokyo Improv Comedy Show",
+      "description": "【1ドリンク付】恵比寿駅から徒歩3分の日本語と英語の即興コメディ。 Looking for comedy clubs near you? Catch English & Japanese improv live at What the Dickens!, just a 3-minute walk from Ebisu Station (1 stop from Shibuya). 1st drink free!",
+      "isPartOf": {
+        "@id": "https://www.piratesoftokyobay.com/#website"
+      },
+      "breadcrumb": {
+        "@id": "https://www.piratesoftokyobay.com/shows#breadcrumb"
+      },
+      "mainEntity": {
+        "@id": "https://www.piratesoftokyobay.com/shows#monthly-show"
+      },
+      "video": {
+        "@id": "https://www.piratesoftokyobay.com/shows#teaser-video"
+      },
+      "inLanguage": [
+        "ja",
+        "en"
+      ]
+    },
+    {
       "@type": "Place",
       "@id": "https://www.piratesoftokyobay.com/shows#venue-what-the-dickens",
       "name": "What the Dickens!",
       "address": {
         "@type": "PostalAddress",
-        "streetAddress": "Roob 6 Bldg 4F, 1-13-3 Ebisunishi",
-        "addressLocality": "Shibuya-ku",
-        "addressRegion": "Tokyo",
+        "streetAddress": "恵比寿西1-13-3 ROOB6ビル4F / Roob 6 Bldg 4F, 1-13-3 Ebisunishi",
+        "addressLocality": "渋谷区",
+        "addressRegion": "東京都",
         "postalCode": "150-0021",
         "addressCountry": "JP"
       },
       "geo": {
         "@type": "GeoCoordinates",
-        "latitude": 35.64766,
-        "longitude": 139.7081
+        "latitude": 35.6476401,
+        "longitude": 139.7079652
       },
       "maximumAttendeeCapacity": 90
     },
@@ -59,7 +113,7 @@
       "@id": "https://www.piratesoftokyobay.com/shows#monthly-show",
       "url": "https://www.piratesoftokyobay.com/shows",
       "name": "日本語と英語の即興コメディ 月例公演（恵比寿）| Pirates of Tokyo Bay Monthly Improv Comedy Show",
-      "description": "毎月日曜日、恵比寿のWhat the Dickens!で開催する日本語と英語の即興コメディライブ。台本なし、お客様のお題からその場で作り上げます。チケット2,500円（1ドリンク付）。English and Japanese improv comedy every month at What the Dickens! in Ebisu, 1 stop from Shibuya. Everything is created live from your suggestions. 1st drink free!",
+      "description": "1月から11月の毎月日曜日、恵比寿のWhat the Dickens!で開催する日本語と英語の即興コメディライブ。台本なし、お客様のお題からその場で作り上げます。チケット2,500円（1ドリンク付）。English & Japanese improv comedy on one Sunday every month, January to November, at What the Dickens! in Ebisu, 1 stop from Shibuya. Everything is created live from your suggestions. 1st drink free!",
       "image": [
         "https://images.squarespace-cdn.com/content/v1/51486988e4b0d1d31cb2d343/2974e858-33ef-42fe-9b39-3dd32e914a32/comedy-show-audience-watching-stage-ebisu.jpg"
       ],
@@ -67,15 +121,10 @@
         "ja",
         "en"
       ],
-      "eventSchedule": {
-        "@type": "Schedule",
-        "startDate": "2026-01-25",
-        "endDate": "2026-11-29",
-        "repeatFrequency": "P1M",
-        "startTime": "19:30:00",
-        "endTime": "21:30:00",
-        "scheduleTimezone": "Asia/Tokyo"
-      },
+      "startDate": "2027-01-24T19:30:00+09:00",
+      "endDate": "2027-11-28T21:30:00+09:00",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "eventStatus": "https://schema.org/EventScheduled",
       "location": {
         "@id": "https://www.piratesoftokyobay.com/shows#venue-what-the-dickens"
       },
@@ -87,31 +136,475 @@
       },
       "offers": {
         "@type": "Offer",
-        "url": "https://fienta.com/o/23134",
+        "url": "https://www.piratesoftokyobay.com/shows",
         "price": "2500",
         "priceCurrency": "JPY",
-        "availability": "https://schema.org/InStock"
-      }
+        "availability": "https://schema.org/InStock",
+        "validFrom": "2026-01-01T00:00:00+09:00"
+      },
+      "subEvent": [
+        {
+          "@type": "Event",
+          "@id": "https://www.piratesoftokyobay.com/shows#show-2027-01-24",
+          "name": "2027年の初笑い！即興コメディ | New Year, New Laughs : English & Japanese Improv",
+          "description": "2027年の初笑いは恵比寿で！日本語と英語の即興コント（1ドリンク付）。Start 2027 with a laugh! English & Japanese improv comedy in Ebisu (1 stop from Shibuya). 1st drink free!",
+          "image": [
+            "https://images.squarespace-cdn.com/content/v1/51486988e4b0d1d31cb2d343/1793611018808-VNMDJ5D9WR4PSMP1S7WG/tokyo-improv-comedy-january-new-year-ebisu-2027.jpg"
+          ],
+          "inLanguage": [
+            "ja",
+            "en"
+          ],
+          "startDate": "2027-01-24T19:30:00+09:00",
+          "endDate": "2027-01-24T21:30:00+09:00",
+          "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+          "eventStatus": "https://schema.org/EventScheduled",
+          "location": {
+            "@id": "https://www.piratesoftokyobay.com/shows#venue-what-the-dickens"
+          },
+          "performer": {
+            "@id": "https://www.piratesoftokyobay.com/#organization"
+          },
+          "organizer": {
+            "@id": "https://www.piratesoftokyobay.com/#organization"
+          },
+          "superEvent": {
+            "@id": "https://www.piratesoftokyobay.com/shows#monthly-show"
+          },
+          "url": "https://www.piratesoftokyobay.com/shows",
+          "offers": {
+            "@type": "Offer",
+            "url": "https://www.piratesoftokyobay.com/shows",
+            "price": "2500",
+            "priceCurrency": "JPY",
+            "availability": "https://schema.org/InStock",
+            "validFrom": "2026-11-05T00:00:00+09:00"
+          },
+          "doorTime": "2027-01-24T19:00:00+09:00"
+        },
+        {
+          "@type": "Event",
+          "@id": "https://www.piratesoftokyobay.com/shows#show-2027-02-28",
+          "name": "バレンタインは恵比寿で大笑い | Comedy Date Night : Sweeter Than Chocolate",
+          "description": "2月はバレンタイン！恵比寿で日本語と英語の即興コントでデートナイトを楽しみませんか？（1ドリンク付）。Valentine's Date Night! Enjoy English & Japanese improv comedy in Ebisu, just 1 stop from Shibuya. 1st drink free!",
+          "image": [
+            "https://images.squarespace-cdn.com/content/v1/51486988e4b0d1d31cb2d343/1793611234420-QK8S6QKOEF7BBKQF7BV8/tokyo-improv-comedy-february-valentines-date-shibuya-2027.jpg"
+          ],
+          "inLanguage": [
+            "ja",
+            "en"
+          ],
+          "startDate": "2027-02-28T19:30:00+09:00",
+          "endDate": "2027-02-28T21:30:00+09:00",
+          "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+          "eventStatus": "https://schema.org/EventScheduled",
+          "location": {
+            "@id": "https://www.piratesoftokyobay.com/shows#venue-what-the-dickens"
+          },
+          "performer": {
+            "@id": "https://www.piratesoftokyobay.com/#organization"
+          },
+          "organizer": {
+            "@id": "https://www.piratesoftokyobay.com/#organization"
+          },
+          "superEvent": {
+            "@id": "https://www.piratesoftokyobay.com/shows#monthly-show"
+          },
+          "url": "https://www.piratesoftokyobay.com/shows",
+          "offers": {
+            "@type": "Offer",
+            "url": "https://www.piratesoftokyobay.com/shows",
+            "price": "2500",
+            "priceCurrency": "JPY",
+            "availability": "https://schema.org/InStock",
+            "validFrom": "2026-11-05T00:00:00+09:00"
+          },
+          "doorTime": "2027-02-28T19:00:00+09:00"
+        },
+        {
+          "@type": "Event",
+          "@id": "https://www.piratesoftokyobay.com/shows#show-2027-03-28",
+          "name": "春の爆笑インプロ祭り | Tokyo Spring Comedy : Bloom & Boom!",
+          "description": "春の訪れを笑いでお祝いしましょう！恵比寿で日本語と英語の即興コメディ（1ドリンク付）。Celebrate Spring in Tokyo with English & Japanese improv comedy! Located in Ebisu, 1 stop from Shibuya. 1st drink free!",
+          "image": [
+            "https://images.squarespace-cdn.com/content/v1/51486988e4b0d1d31cb2d343/1793611419230-T4PW3ZSKWD71S3YSRQOP/tokyo-improv-comedy-march-spring-special-ebisu-2027.jpg"
+          ],
+          "inLanguage": [
+            "ja",
+            "en"
+          ],
+          "startDate": "2027-03-28T19:30:00+09:00",
+          "endDate": "2027-03-28T21:30:00+09:00",
+          "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+          "eventStatus": "https://schema.org/EventScheduled",
+          "location": {
+            "@id": "https://www.piratesoftokyobay.com/shows#venue-what-the-dickens"
+          },
+          "performer": {
+            "@id": "https://www.piratesoftokyobay.com/#organization"
+          },
+          "organizer": {
+            "@id": "https://www.piratesoftokyobay.com/#organization"
+          },
+          "superEvent": {
+            "@id": "https://www.piratesoftokyobay.com/shows#monthly-show"
+          },
+          "url": "https://www.piratesoftokyobay.com/shows",
+          "offers": {
+            "@type": "Offer",
+            "url": "https://www.piratesoftokyobay.com/shows",
+            "price": "2500",
+            "priceCurrency": "JPY",
+            "availability": "https://schema.org/InStock",
+            "validFrom": "2026-11-05T00:00:00+09:00"
+          },
+          "doorTime": "2027-03-28T19:00:00+09:00"
+        },
+        {
+          "@type": "Event",
+          "@id": "https://www.piratesoftokyobay.com/shows#show-2027-04-18",
+          "name": "新生活の疲れを笑いで吹っ飛ばせ！ | Fresh Start Comedy : No Script, All Fun",
+          "description": "お花見の後は恵比寿でコメディナイト！日本語と英語の即興コント（1ドリンク付）。After the cherry blossoms, come for the laughs! English & Japanese improv comedy in Ebisu. 1st drink free!",
+          "image": [
+            "https://images.squarespace-cdn.com/content/v1/51486988e4b0d1d31cb2d343/1793611547759-O60IIJMP9UUP2TB2JKG2/tokyo-improv-comedy-april-hanami-cherry-blossom-party-2027.jpg"
+          ],
+          "inLanguage": [
+            "ja",
+            "en"
+          ],
+          "startDate": "2027-04-18T19:30:00+09:00",
+          "endDate": "2027-04-18T21:30:00+09:00",
+          "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+          "eventStatus": "https://schema.org/EventScheduled",
+          "location": {
+            "@id": "https://www.piratesoftokyobay.com/shows#venue-what-the-dickens"
+          },
+          "performer": {
+            "@id": "https://www.piratesoftokyobay.com/#organization"
+          },
+          "organizer": {
+            "@id": "https://www.piratesoftokyobay.com/#organization"
+          },
+          "superEvent": {
+            "@id": "https://www.piratesoftokyobay.com/shows#monthly-show"
+          },
+          "url": "https://www.piratesoftokyobay.com/shows",
+          "offers": {
+            "@type": "Offer",
+            "url": "https://www.piratesoftokyobay.com/shows",
+            "price": "2500",
+            "priceCurrency": "JPY",
+            "availability": "https://schema.org/InStock",
+            "validFrom": "2026-11-05T00:00:00+09:00"
+          },
+          "doorTime": "2027-04-18T19:00:00+09:00"
+        },
+        {
+          "@type": "Event",
+          "@id": "https://www.piratesoftokyobay.com/shows#show-2027-05-30",
+          "name": "五月病を笑いで治療！ | Golden Comedy Night : The Cure for May Blues",
+          "description": "ゴールデンウィークの疲れを恵比寿で笑いで吹き飛ばそう！日本語と英語の即興コント（1ドリンク付）。Recover from Golden Week with a laugh! English & Japanese improv comedy in Ebisu (1 stop from Shibuya). 1st drink free!",
+          "image": [
+            "https://images.squarespace-cdn.com/content/v1/51486988e4b0d1d31cb2d343/1793611755236-FWO0D7ITIY4SDD3DHQ83/tokyo-improv-comedy-may-golden-week-event-tokyo-2027.jpg"
+          ],
+          "inLanguage": [
+            "ja",
+            "en"
+          ],
+          "startDate": "2027-05-30T19:30:00+09:00",
+          "endDate": "2027-05-30T21:30:00+09:00",
+          "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+          "eventStatus": "https://schema.org/EventScheduled",
+          "location": {
+            "@id": "https://www.piratesoftokyobay.com/shows#venue-what-the-dickens"
+          },
+          "performer": {
+            "@id": "https://www.piratesoftokyobay.com/#organization"
+          },
+          "organizer": {
+            "@id": "https://www.piratesoftokyobay.com/#organization"
+          },
+          "superEvent": {
+            "@id": "https://www.piratesoftokyobay.com/shows#monthly-show"
+          },
+          "url": "https://www.piratesoftokyobay.com/shows",
+          "offers": {
+            "@type": "Offer",
+            "url": "https://www.piratesoftokyobay.com/shows",
+            "price": "2500",
+            "priceCurrency": "JPY",
+            "availability": "https://schema.org/InStock",
+            "validFrom": "2026-11-05T00:00:00+09:00"
+          },
+          "doorTime": "2027-05-30T19:00:00+09:00"
+        },
+        {
+          "@type": "Event",
+          "@id": "https://www.piratesoftokyobay.com/shows#show-2027-06-27",
+          "name": "雨の日は恵比寿で乾杯！ | Rainy Season Rescue : Indoor Comedy Party",
+          "description": "雨の日でも楽しめる！恵比寿で梅雨の憂鬱を吹き飛ばす日本語と英語の即興コント（1ドリンク付）。Escape the rain! The perfect indoor activity in Tokyo. English & Japanese improv comedy in Ebisu. 1st drink free!",
+          "image": [
+            "https://images.squarespace-cdn.com/content/v1/51486988e4b0d1d31cb2d343/1793611876307-DSDTKFMM3EP1D73M50IA/tokyo-improv-comedy-june-rainy-season-indoor-activity-2027.jpg"
+          ],
+          "inLanguage": [
+            "ja",
+            "en"
+          ],
+          "startDate": "2027-06-27T19:30:00+09:00",
+          "endDate": "2027-06-27T21:30:00+09:00",
+          "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+          "eventStatus": "https://schema.org/EventScheduled",
+          "location": {
+            "@id": "https://www.piratesoftokyobay.com/shows#venue-what-the-dickens"
+          },
+          "performer": {
+            "@id": "https://www.piratesoftokyobay.com/#organization"
+          },
+          "organizer": {
+            "@id": "https://www.piratesoftokyobay.com/#organization"
+          },
+          "superEvent": {
+            "@id": "https://www.piratesoftokyobay.com/shows#monthly-show"
+          },
+          "url": "https://www.piratesoftokyobay.com/shows",
+          "offers": {
+            "@type": "Offer",
+            "url": "https://www.piratesoftokyobay.com/shows",
+            "price": "2500",
+            "priceCurrency": "JPY",
+            "availability": "https://schema.org/InStock",
+            "validFrom": "2026-11-05T00:00:00+09:00"
+          },
+          "doorTime": "2027-06-27T19:00:00+09:00"
+        },
+        {
+          "@type": "Event",
+          "@id": "https://www.piratesoftokyobay.com/shows#show-2027-07-18",
+          "name": "夏だ！ビールだ！即興だ！ | Beer & Comedy : English & Japanese Improv",
+          "description": "暑さを忘れて恵比寿で笑いましょう！日本語と英語の即興コント（1ドリンク付）。Cool down with a laugh! Summer English & Japanese improv comedy in Ebisu, Tokyo. 1st drink free!",
+          "image": [
+            "https://images.squarespace-cdn.com/content/v1/51486988e4b0d1d31cb2d343/1793612021091-DUX1P4C14YXBT8CWRM2Z/tokyo-improv-comedy-july-summer-tanabata-ebisu-2027.jpg"
+          ],
+          "inLanguage": [
+            "ja",
+            "en"
+          ],
+          "startDate": "2027-07-18T19:30:00+09:00",
+          "endDate": "2027-07-18T21:30:00+09:00",
+          "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+          "eventStatus": "https://schema.org/EventScheduled",
+          "location": {
+            "@id": "https://www.piratesoftokyobay.com/shows#venue-what-the-dickens"
+          },
+          "performer": {
+            "@id": "https://www.piratesoftokyobay.com/#organization"
+          },
+          "organizer": {
+            "@id": "https://www.piratesoftokyobay.com/#organization"
+          },
+          "superEvent": {
+            "@id": "https://www.piratesoftokyobay.com/shows#monthly-show"
+          },
+          "url": "https://www.piratesoftokyobay.com/shows",
+          "offers": {
+            "@type": "Offer",
+            "url": "https://www.piratesoftokyobay.com/shows",
+            "price": "2500",
+            "priceCurrency": "JPY",
+            "availability": "https://schema.org/InStock",
+            "validFrom": "2026-11-05T00:00:00+09:00"
+          },
+          "doorTime": "2027-07-18T19:00:00+09:00"
+        },
+        {
+          "@type": "Event",
+          "@id": "https://www.piratesoftokyobay.com/shows#show-2027-08-22",
+          "name": "納涼！真夏の爆笑ライブ | Cool Down Comedy : Chillingly Funny",
+          "description": "夏の終わりの思い出に！恵比寿で日本語と英語の即興コメディ（1ドリンク付）。End your summer with a laugh! English & Japanese improv comedy at What the Dickens!, Ebisu. 1st drink free!",
+          "image": [
+            "https://images.squarespace-cdn.com/content/v1/51486988e4b0d1d31cb2d343/1793612205452-J6VE961U67A3DNHDUT18/tokyo-improv-comedy-august-summer-night-entertainment-2027.jpg"
+          ],
+          "inLanguage": [
+            "ja",
+            "en"
+          ],
+          "startDate": "2027-08-22T19:30:00+09:00",
+          "endDate": "2027-08-22T21:30:00+09:00",
+          "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+          "eventStatus": "https://schema.org/EventScheduled",
+          "location": {
+            "@id": "https://www.piratesoftokyobay.com/shows#venue-what-the-dickens"
+          },
+          "performer": {
+            "@id": "https://www.piratesoftokyobay.com/#organization"
+          },
+          "organizer": {
+            "@id": "https://www.piratesoftokyobay.com/#organization"
+          },
+          "superEvent": {
+            "@id": "https://www.piratesoftokyobay.com/shows#monthly-show"
+          },
+          "url": "https://www.piratesoftokyobay.com/shows",
+          "offers": {
+            "@type": "Offer",
+            "url": "https://www.piratesoftokyobay.com/shows",
+            "price": "2500",
+            "priceCurrency": "JPY",
+            "availability": "https://schema.org/InStock",
+            "validFrom": "2026-11-05T00:00:00+09:00"
+          },
+          "doorTime": "2027-08-22T19:00:00+09:00"
+        },
+        {
+          "@type": "Event",
+          "@id": "https://www.piratesoftokyobay.com/shows#show-2027-09-19",
+          "name": "食欲の秋、笑いの秋！ | Autumn Laughs : Comedy Harvest",
+          "description": "シルバーウィークの夜は恵比寿でコメディで決まり！日本語と英語の即興コント（1ドリンク付）。Celebrate Silver Week with English & Japanese improv comedy in Ebisu! Just 1 stop from Shibuya. 1st drink free!",
+          "image": [
+            "https://images.squarespace-cdn.com/content/v1/51486988e4b0d1d31cb2d343/1793612323048-0J4FX1W9H6L4B991HIVM/tokyo-improv-comedy-september-silver-week-shibuya-2027.jpg"
+          ],
+          "inLanguage": [
+            "ja",
+            "en"
+          ],
+          "startDate": "2027-09-19T19:30:00+09:00",
+          "endDate": "2027-09-19T21:30:00+09:00",
+          "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+          "eventStatus": "https://schema.org/EventScheduled",
+          "location": {
+            "@id": "https://www.piratesoftokyobay.com/shows#venue-what-the-dickens"
+          },
+          "performer": {
+            "@id": "https://www.piratesoftokyobay.com/#organization"
+          },
+          "organizer": {
+            "@id": "https://www.piratesoftokyobay.com/#organization"
+          },
+          "superEvent": {
+            "@id": "https://www.piratesoftokyobay.com/shows#monthly-show"
+          },
+          "url": "https://www.piratesoftokyobay.com/shows",
+          "offers": {
+            "@type": "Offer",
+            "url": "https://www.piratesoftokyobay.com/shows",
+            "price": "2500",
+            "priceCurrency": "JPY",
+            "availability": "https://schema.org/InStock",
+            "validFrom": "2026-11-05T00:00:00+09:00"
+          },
+          "doorTime": "2027-09-19T19:00:00+09:00"
+        },
+        {
+          "@type": "Event",
+          "@id": "https://www.piratesoftokyobay.com/shows#show-2027-10-24",
+          "name": "ハロウィン・コメディナイト | Halloween Improv Party : Tricks & Treats",
+          "description": "ハロウィンは恵比寿で仮装して笑おう！日本語と英語の即興コント（1ドリンク付）。Halloween Party in Tokyo! Wear a costume and enjoy English & Japanese improv comedy in Ebisu. 1st drink free!",
+          "image": [
+            "https://images.squarespace-cdn.com/content/v1/51486988e4b0d1d31cb2d343/1793612469634-ZGJ8QULC65BV3P2LHLXC/tokyo-improv-comedy-october-halloween-party-ebisu-2027.jpg"
+          ],
+          "inLanguage": [
+            "ja",
+            "en"
+          ],
+          "startDate": "2027-10-24T19:30:00+09:00",
+          "endDate": "2027-10-24T21:30:00+09:00",
+          "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+          "eventStatus": "https://schema.org/EventScheduled",
+          "location": {
+            "@id": "https://www.piratesoftokyobay.com/shows#venue-what-the-dickens"
+          },
+          "performer": {
+            "@id": "https://www.piratesoftokyobay.com/#organization"
+          },
+          "organizer": {
+            "@id": "https://www.piratesoftokyobay.com/#organization"
+          },
+          "superEvent": {
+            "@id": "https://www.piratesoftokyobay.com/shows#monthly-show"
+          },
+          "url": "https://www.piratesoftokyobay.com/shows",
+          "offers": {
+            "@type": "Offer",
+            "url": "https://www.piratesoftokyobay.com/shows",
+            "price": "2500",
+            "priceCurrency": "JPY",
+            "availability": "https://schema.org/InStock",
+            "validFrom": "2026-11-05T00:00:00+09:00"
+          },
+          "doorTime": "2027-10-24T19:00:00+09:00"
+        },
+        {
+          "@type": "Event",
+          "@id": "https://www.piratesoftokyobay.com/shows#show-2027-11-28",
+          "name": "感謝の気持ちを込めて…大爆笑！ | Thanksgiving Comedy : Feast of Laughs",
+          "description": "秋の夜長は恵比寿でコメディと共に。日本語と英語の即興コントで感謝祭を祝おう！（1ドリンク付）。Celebrate Thanksgiving with English & Japanese improv comedy in Ebisu, Tokyo. 1st drink free!",
+          "image": [
+            "https://images.squarespace-cdn.com/content/v1/51486988e4b0d1d31cb2d343/1793612647464-K8Y0LL85NIJTC0DIEKY9/tokyo-improv-comedy-november-thanksgiving-autumn-2027.jpg"
+          ],
+          "inLanguage": [
+            "ja",
+            "en"
+          ],
+          "startDate": "2027-11-28T19:30:00+09:00",
+          "endDate": "2027-11-28T21:30:00+09:00",
+          "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+          "eventStatus": "https://schema.org/EventScheduled",
+          "location": {
+            "@id": "https://www.piratesoftokyobay.com/shows#venue-what-the-dickens"
+          },
+          "performer": {
+            "@id": "https://www.piratesoftokyobay.com/#organization"
+          },
+          "organizer": {
+            "@id": "https://www.piratesoftokyobay.com/#organization"
+          },
+          "superEvent": {
+            "@id": "https://www.piratesoftokyobay.com/shows#monthly-show"
+          },
+          "url": "https://www.piratesoftokyobay.com/shows",
+          "offers": {
+            "@type": "Offer",
+            "url": "https://www.piratesoftokyobay.com/shows",
+            "price": "2500",
+            "priceCurrency": "JPY",
+            "availability": "https://schema.org/InStock",
+            "validFrom": "2026-11-05T00:00:00+09:00"
+          },
+          "doorTime": "2027-11-28T19:00:00+09:00"
+        }
+      ]
     },
     {
       "@type": "VideoObject",
       "@id": "https://www.piratesoftokyobay.com/shows#teaser-video",
-      "name": "Pirates of Tokyo Bay Improv Comedy Teaser",
-      "description": "Looking for live comedy near you? Watch our show teaser featuring the audience, performance style, and quick cast interviews! Experience the vibe of Tokyo's premier English and Japanese improv comedy show in Ebisu. 1st drink free!",
+      "name": "パイレーツ・オブ・東京湾 即興コメディ ティーザー映像 / Pirates of Tokyo Bay Improv Comedy Teaser",
+      "description": "観客の様子、公演スタイル、キャストのミニインタビューを収めたティーザー映像。恵比寿で毎月開催する日本語と英語の即興コメディです（チケットは1ドリンク付）。Looking for live comedy near you? Watch our show teaser featuring the audience, performance style, and quick cast interviews! English & Japanese improv comedy in Ebisu. 1st drink free!",
       "thumbnailUrl": "https://i.ytimg.com/vi/KpScnwm7xAc/maxresdefault.jpg",
       "uploadDate": "2026-02-27T08:00:00+09:00",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/KpScnwm7xAc"
+      "contentUrl": "https://www.youtube.com/watch?v=KpScnwm7xAc",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/KpScnwm7xAc",
+      "inLanguage": [
+        "ja",
+        "en"
+      ]
     },
     {
       "@type": "FAQPage",
       "@id": "https://www.piratesoftokyobay.com/shows#faq",
+      "isPartOf": {
+        "@id": "https://www.piratesoftokyobay.com/shows#webpage"
+      },
+      "inLanguage": [
+        "ja",
+        "en"
+      ],
       "mainEntity": [
         {
           "@type": "Question",
           "name": "事前予約は必要ですか？/ Do I need to book in advance?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "事前予約をお勧めします。席が埋まるのが早いため、当日券の保証はできません。オンラインでご購入いただくと安心です。チケットには1ドリンクが付いています！ We strongly recommend booking in advance as seats fill up fast and walk-in availability is not guaranteed. Booking online takes 2 minutes and your ticket includes your first drink free."
+            "text": "事前予約をお勧めします。席が埋まるのが早いため、当日券の保証はできません。オンラインでご購入いただくと安心です。購入は2分で完了します。チケットには1ドリンクが付いています！ We strongly recommend booking in advance as seats fill up fast and walk-in availability is not guaranteed. Booking online takes 2 minutes and your ticket includes your first drink free."
           }
         },
         {
@@ -119,7 +612,7 @@
           "name": "日本語（または英語）しかわからなくても楽しめますか？/ What if I only speak Japanese or only speak English?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "もちろんです！ ジェスチャー、表情、「デタラメ語」を多用するので、どちらか一方の言語しかわからなくても十分楽しめます。実際、片方の言語しか話せないお客様も毎回たくさんいらっしゃいます。 Yes, absolutely. We use physical comedy, facial expressions, and gibberish so that even if you only understand one language, you will still laugh. We have audience members who speak only Japanese or only English at every single show."
+            "text": "もちろんです！ジェスチャー、表情、「デタラメ語」を多用するので、どちらか一方の言語しかわからなくても十分楽しめます。実際、片方の言語しか話せないお客様も毎回たくさんいらっしゃいます。 We use physical comedy, facial expressions, and gibberish so that even if you only understand one language, you will still laugh. We have audience members who speak only Japanese or only English at every single show."
           }
         },
         {
@@ -127,7 +620,7 @@
           "name": "デートや職場のグループ、観光客にも向いていますか？/ Is it good for a date night, office group, or tourists?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "すべてにおすすめです！ デートにはサプライズ感のある特別な夜を。職場グループには会話が弾む共通体験を。旅行者の方には東京ならではのユニークな思い出を。どんな組み合わせのグループでも楽しめるよう設計されています。 All three. Date nights love the unpredictable energy and relaxed pub setting. Office groups get a shared experience that sparks conversation for weeks. Tourists get something genuinely unique to Tokyo that they can't find anywhere else. The show is designed to work for any mix of people."
+            "text": "すべてにおすすめです！ デートにはサプライズ感のある特別な夜を。職場グループには会話が弾む共通体験を。旅行者の方には東京ならではのユニークな思い出を。どんな組み合わせのグループでも楽しめるよう設計されています。 デート向けの過ごし方はこちら → All three. Date nights love the unpredictable energy and relaxed pub setting. Office groups get a shared experience that sparks conversation for weeks. Tourists get something genuinely unique to Tokyo that they can't find anywhere else. The show is designed to work for any mix of people. See the date night plan →"
           }
         },
         {
@@ -135,7 +628,7 @@
           "name": "ショーはどのくらいの時間ですか？/ How long is the show?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "開場は午後7時（19:00）、開演は午後7時30分（19:30）、終演は午後9時30分頃（21:30）です。約1時間45分のショーです。 Doors open at 7:00pm, the show starts at 7:30pm and ends at approximately 9:30pm. The performance itself is around 1 hour 45 minutes."
+            "text": "休憩15分を含めて約2時間です。 The performance itself is about 2 hours, including a 15-minute intermission."
           }
         },
         {
@@ -151,7 +644,7 @@
           "name": "当日はどんな流れですか？/ What should I expect on the night?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "開場後はお好きな席にお座りいただき、1ドリンク無料サービスをご利用ください。開演前にバーでフード・ドリンクを追加注文することもできます。ショー中は観客の皆様からお題をいただきながら進行します——参加が楽しさの秘訣です！ Arrive from 7:00pm, grab your free drink, and find a seat. You can order food and additional drinks from the bar before and during the show. During the performance the cast will take suggestions from the audience. The more you participate, the more fun it gets."
+            "text": "開場後はお好きな席にお座りいただき、1ドリンク無料サービスをご利用ください。開演前にバーでフード・ドリンクを追加注文することもできます。ショー中は観客の皆様からお題をいただきながら進行します。参加が楽しさの秘訣です！ 当日の流れをくわしく見る → Arrive from 7:00pm, grab your free drink, and find a seat. You can order food and additional drinks from the bar before and during the show. During the performance the cast will take suggestions from the audience. The more you participate, the more fun it gets. Read the first-timer guide →"
           }
         },
         {
@@ -159,7 +652,7 @@
           "name": "観客参加型ですか？参加は必須ですか？/ Is it audience participation? Do I have to participate?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "はい、観客参加型のショーです！お客様からいただいたお題をもとに、キャストがその場でシーンを作り上げます。お題は英語でも日本語でもOK。ただし、ステージに上がっていただく必要はありません。声を出してお題を出すだけで参加完了です。もちろん、見ているだけでも十分楽しめます。 Yes, the show is fully audience-driven! The cast creates every scene from suggestions you shout out — in English or Japanese. You never have to go on stage. Just call out an idea when the cast asks, and you're part of the show. Of course, you can also just sit back and enjoy."
+            "text": "はい、観客参加型のショーです！お客様からいただいたお題をもとに、キャストがその場でシーンを作り上げます。お題は英語でも日本語でもOK。ただし、ステージに上がっていただく必要はありません。声を出してお題を出すだけで参加完了です。もちろん、見ているだけでも十分楽しめます。 Yes, the show is fully audience-driven! The cast creates every scene from suggestions you shout out, in English or Japanese. You never have to go on stage. Just call out an idea when the cast asks, and you're part of the show. Of course, you can also just sit back and enjoy."
           }
         }
       ]
@@ -171,13 +664,13 @@
         {
           "@type": "ListItem",
           "position": 1,
-          "name": "Home",
+          "name": "ホーム / Home",
           "item": "https://www.piratesoftokyobay.com"
         },
         {
           "@type": "ListItem",
           "position": 2,
-          "name": "Shows",
+          "name": "公演情報 / Shows",
           "item": "https://www.piratesoftokyobay.com/shows"
         }
       ]

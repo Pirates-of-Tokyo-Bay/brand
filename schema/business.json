@@ -13,7 +13,7 @@
         "url": "https://www.piratesoftokyobay.com",
         "logo": {
           "@type": "ImageObject",
-          "url": "https://static1.squarespace.com/static/51486988e4b0d1d31cb2d343/t/696ac500bc0e3720725145ae/1768604929009/pirates-of-tokyo-bay-logo-icon.jpeg"
+          "url": "https://images.squarespace-cdn.com/content/v1/51486988e4b0d1d31cb2d343/41ebe265-e984-424c-9836-508c0ff58ec4/pirates-of-tokyo-bay-english-japanese-improv-comedy-tokyo-logo.png"
         },
         "hasCredential": {
           "@type": "EducationalOccupationalCredential",
@@ -30,6 +30,7 @@
           "https://ja.wikipedia.org/wiki/パイレーツ・オブ・東京湾",
           "https://www.wikidata.org/wiki/Q138448067",
           "https://www.crunchbase.com/organization/pirates-of-tokyo-bay",
+          "https://improvarchive.org/companies/pirates-of-tokyo-bay",
           "https://maps.google.com/?cid=6581378796342356083",
           "https://maps.apple.com/place?place-id=I6FAE78A432E15B60",
           "https://github.com/Pirates-of-Tokyo-Bay",
@@ -74,7 +75,7 @@
           "name": "研修は何名から対応可能ですか？/ What is the minimum group size for a workshop?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "1名様から対応可能です（経営者向け1on1トレーニングの実績もございます）。最大50名程度までのグループに対応しています。From 1 person (we have experience with 1-on-1 CEO training) up to groups of approximately 50."
+            "text": "1名様から対応可能です（経営者向け1on1トレーニングの実績もございます）。最大50名程度までのグループに対応しています。お気軽にご相談ください。 From 1 person (we have experience with 1-on-1 CEO training) up to groups of approximately 50. Contact us to discuss your team size."
           }
         },
         {
@@ -82,7 +83,7 @@
           "name": "研修の所要時間はどれくらいですか？/ How long is a typical training session?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "1回のセッションは最低3時間です。単発のアイスブレイク型研修も可能ですが、最も効果的なのは週1回・3時間のセッションを3〜6週間継続するプログラムです。Each session is a minimum of 3 hours. A single session works well as an icebreaker, but we recommend a recurring weekly program of 3–6 weeks for lasting results."
+            "text": "単発の研修は3時間が標準です。1〜2時間のアイスブレイク型セッションも承っています。最も効果的なのは、週1回のセッションを4〜8回継続するシリーズプログラムです。毎週スキルを積み重ねることで、チームに定着する変化を生み出します。 A standard one-off session runs 3 hours, and shorter 1-2 hour icebreakers are available on request. For lasting results, we recommend a weekly series of 4-8 sessions. Building skills week over week is how real team transformation happens."
           }
         },
         {
@@ -103,7 +104,7 @@
         },
         {
           "@type": "Question",
-          "name": "研修の料金はどのくらいですか？/ How much does corporate training cost in Tokyo?",
+          "name": "研修の料金はどのくらいですか？/ How much does corporate training cost?",
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "料金はプログラムの内容、参加人数、回数によって異なりますが、10万円（税別）からご案内しています。詳しくはお気軽にお問い合わせください。無料でお見積もりいたします。Pricing depends on program scope, group size, and number of sessions, starting from ¥100,000 (before tax). Contact us for a free consultation and quote."

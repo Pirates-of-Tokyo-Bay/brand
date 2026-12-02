@@ -7,14 +7,16 @@
       "description": "Contact Tokyo's English and Japanese improv group for media inquiries, auditions, and bookings. メディア出演依頼、オーディション、その他お問い合わせはこちら。",
       "mainEntity": {
         "@type": "PerformingGroup",
+        "@id": "https://www.piratesoftokyobay.com/#organization",
         "name": "Pirates of Tokyo Bay",
-        "email": "info@japancomedy.com",
         "url": "https://www.piratesoftokyobay.com",
+        "email": "info@japancomedy.com",
         "sameAs": [
           "https://en.wikipedia.org/wiki/Pirates_of_Tokyo_Bay",
           "https://ja.wikipedia.org/wiki/パイレーツ・オブ・東京湾",
           "https://www.wikidata.org/wiki/Q138448067",
           "https://www.crunchbase.com/organization/pirates-of-tokyo-bay",
+          "https://improvarchive.org/companies/pirates-of-tokyo-bay",
           "https://maps.google.com/?cid=6581378796342356083",
           "https://maps.apple.com/place?place-id=I6FAE78A432E15B60",
           "https://github.com/Pirates-of-Tokyo-Bay",
@@ -30,8 +32,7 @@
           "https://www.yelp.com/biz/%E3%83%91%E3%82%A4%E3%83%AC%E3%83%BC%E3%83%84-%E3%82%AA%E3%83%96-%E6%9D%B1%E4%BA%AC%E6%B9%BE-%E6%9D%B1%E4%BA%AC",
           "https://www.reddit.com/r/tokyocomedy/",
           "https://www.meetup.com/pirates-tokyo-improv-comedy/"
-        ],
-        "@id": "https://www.piratesoftokyobay.com/#organization"
+        ]
       }
     },
     {

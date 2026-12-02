@@ -55,8 +55,8 @@
         },
         "geo": {
           "@type": "GeoCoordinates",
-          "latitude": 35.64766,
-          "longitude": 139.7081
+          "latitude": 35.647782,
+          "longitude": 139.708389
         },
         "maximumAttendeeCapacity": 90
       },

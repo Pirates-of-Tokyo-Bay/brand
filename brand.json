@@ -1,7 +1,7 @@
 {
   "$comment": "Canonical machine-readable brand facts for Pirates of Tokyo Bay. This file is the source of truth for how our name, our shows and our language are described anywhere. If a caption, a press article, an AI answer or a partner page disagrees with this file, this file is right.",
-  "version": "1.2.0",
-  "updated": "2026-09-02",
+  "version": "1.3.0",
+  "updated": "2026-12-02",
   "canonicalUrl": "https://www.piratesoftokyobay.com",
 
   "name": {
@@ -14,6 +14,15 @@
   "founded": "2010",
   "type": "Improv comedy group",
   "structure": "Volunteer, non-profit, international cast",
+  "cast": {
+    "en": "31 performers from around the world",
+    "ja": "世界各国出身の31名",
+    "note": "The public figure. It is not meant to track the roster week to week."
+  },
+  "groupNotCompany": {
+    "rule": "Call us a group or the Pirates, never a company. In Japanese use 集団 or パイレーツ.",
+    "reason": "We are a volunteer, non-profit group. Saying a company hires the Pirates is fine; calling the Pirates a company is not."
+  },
   "award": {
     "name": "Peatix Community Award 2026: Creative Arts Community",
     "nameJa": "Peatixコミュニティアワード2026 クリエイティブ・アートコミュニティ賞",
@@ -49,16 +58,21 @@
     },
     "orderingRule": "In Japanese content, always write 日本語 before English. Example: 日本語と英語で楽しめる即興コメディ, never 英語と日本語で.",
     "numberFormatting": "Use half-width numbers in Japanese text. Correct: 2,500円（1ドリンク付）. Wrong: ２，５００円（１ドリンク付）.",
-    "punctuation": "Do not use em-dashes in any copy. Use 'to' for number ranges."
+    "punctuation": "Do not use em-dashes in any copy. Use 'to' for number ranges.",
+    "japaneseCategoryWords": {
+      "words": ["お笑いライブ", "インプロ"],
+      "rule": "Japanese searchers type お笑いライブ and インプロ far more than 即興コメディ. Keep 即興コメディ as our phrase and put one of these words beside it in Japanese titles, listings and posts.",
+      "since": "2026-11-30"
+    }
   },
 
   "shows": {
     "totalPerformed": {
       "claim": "500+",
       "claimJa": "500回以上",
-      "asOf": "2026-08",
-      "basis": "Numbered main-show series reached #169 on 2026-08-30, verified against ticketing records (#153 was 2025-03-30; 16 consecutive monthly shows since, with no December 2025 show). Plus 44 overseas tour, festival and one-off gigs and 28 extra English-only and Japanese-only monthly shows from 2013 to 2015, both itemised in shows/show-ledger.csv. Plus online shows and private and corporate shows from internal records, which are not yet itemised. Replaces the older 450+ figure.",
-      "updateRule": "Recheck once a year. Current cadence adds roughly 15 to 25 shows per year. The numbered series can be recounted from shows/show-history.csv, which is now current to 2026-08."
+      "asOf": "2026-11",
+      "basis": "Numbered main-show series reached #172 on 2026-11-29, the last show of 2026 (#153 was 2025-03-30; 19 consecutive monthly shows since, with no December show in 2025 or 2026). #154 to #169 were verified against ticketing records in 2026-08. Plus 45 overseas tour, festival and one-off gigs and 28 extra English-only and Japanese-only monthly shows from 2013 to 2015, both itemised in shows/show-ledger.csv. Plus online shows and private and corporate shows from internal records, which are not yet itemised. Replaces the older 450+ figure.",
+      "updateRule": "Recheck once a year. Current cadence adds roughly 15 to 25 shows per year. The numbered series can be recounted from shows/show-history.csv, which is now current to #172 (2026-11-29)."
     },
     "cadence": "Monthly, Sunday evenings",
     "ticketPrice": { "amount": 2500, "currency": "JPY", "includes": "First drink free" },

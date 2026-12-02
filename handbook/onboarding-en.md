@@ -110,7 +110,7 @@ Got Your Back applies to language too. If a fellow Pirate is struggling in their
 - Approved strings: "English and Japanese improv comedy" in English, and 「日本語と英語で楽しめる即興コメディ」 in Japanese (short Japanese label: 「日本語＆英語」).
 - Banned: never describe the group with the word "Bilingual" or 「バイリンガル」 in any post, flyer, or conversation. Always use the approved strings above.
 - Why: we used to use it, but it made guests think they need both languages to enjoy the show. "Japanese & English" tells people that either language is enough.
-- Proof points you may cite: Winner of the Peatix Community Award 2026 (Creative Arts Community, selected from over 250 communities), TripAdvisor #4 Theater & Concerts in Shibuya, performing since 2010.
+- Proof points you may cite: Winner of the Peatix Community Award 2026 (Creative Arts Community, selected from over 250 communities), TripAdvisor #3 Theater & Concerts in Shibuya, performing since 2010.
 
 ## Posting Rules
 

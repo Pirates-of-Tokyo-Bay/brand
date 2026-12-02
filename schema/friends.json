@@ -5,7 +5,7 @@
       "@type": "WebPage",
       "@id": "https://www.piratesoftokyobay.com/friends#webpage",
       "name": "Tokyo Performing Arts Friends | Pirates of Tokyo Bay",
-      "description": "東京で活躍する演劇・コメディグループをご紹介。Meet our friends in Tokyo's performing arts scene — theatre, stand-up, and improv groups we admire and recommend.",
+      "description": "東京で活躍する演劇・コメディグループをご紹介。Meet our friends in Tokyo's performing arts scene: theatre, stand-up, and improv groups we admire and recommend.",
       "url": "https://www.piratesoftokyobay.com/friends",
       "isPartOf": {
         "@type": "WebSite",
@@ -22,6 +22,7 @@
           "https://ja.wikipedia.org/wiki/パイレーツ・オブ・東京湾",
           "https://www.wikidata.org/wiki/Q138448067",
           "https://www.crunchbase.com/organization/pirates-of-tokyo-bay",
+          "https://improvarchive.org/companies/pirates-of-tokyo-bay",
           "https://maps.google.com/?cid=6581378796342356083",
           "https://maps.apple.com/place?place-id=I6FAE78A432E15B60",
           "https://github.com/Pirates-of-Tokyo-Bay",
