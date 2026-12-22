@@ -11,7 +11,7 @@
       "award": "Peatixコミュニティアワード2026「クリエイティブ・アートコミュニティ賞」受賞 / Peatix Community Award 2026: Creative Arts Community",
       "member": {
         "@type": "Person",
-        "name": "林大介 Daisuke Hayashi",
+        "name": "林万介 Hayashi Mansuke",
         "memberOf": [
           {
             "@type": "Organization",
@@ -185,8 +185,8 @@
         {
           "@type": "Event",
           "@id": "https://www.piratesoftokyobay.com/shows#show-2027-02-28",
-          "name": "バレンタインは恵比寿で大笑い | Comedy Date Night : Sweeter Than Chocolate",
-          "description": "2月はバレンタイン！恵比寿で日本語と英語の即興コントでデートナイトを楽しみませんか？（1ドリンク付）。Valentine's Date Night! Enjoy English & Japanese improv comedy in Ebisu, just 1 stop from Shibuya. 1st drink free!",
+          "name": "冬のデートは恵比寿で大笑い | Comedy Date Night : Warmer Than Hot Chocolate",
+          "description": "冬のデートに！恵比寿で日本語と英語の即興コントを楽しみませんか？（1ドリンク付）。Winter Date Night! Enjoy English & Japanese improv comedy in Ebisu, just 1 stop from Shibuya. 1st drink free!",
           "image": [
             "https://images.squarespace-cdn.com/content/v1/51486988e4b0d1d31cb2d343/1793611234420-QK8S6QKOEF7BBKQF7BV8/tokyo-improv-comedy-february-valentines-date-shibuya-2027.jpg"
           ],

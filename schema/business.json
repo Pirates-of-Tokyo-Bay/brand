@@ -18,7 +18,7 @@
         "hasCredential": {
           "@type": "EducationalOccupationalCredential",
           "name": "Featured Instructor: GLOBIS Unlimited",
-          "url": "https://globisunlimited.com/course/improv-techniques-for-business/",
+          "url": "https://www.globis.ac.jp/insights/entrepreneurship-business-strategy/the-hidden-benefits-of-improv-for-business-professionals/",
           "recognizedBy": {
             "@type": "Organization",
             "name": "GLOBIS University",
@@ -124,6 +124,22 @@
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "はい、可能です。2〜3時間の半日プログラムが最も人気ですが、チームオフサイトやキックオフイベント向けに1〜2時間のアイスブレイク型セッションも実施しています。短時間でもインプロの楽しさとチームビルディング効果を体験いただけます。Yes. While our most popular format is a 2-3 hour half-day session, we also offer focused 1-2 hour icebreaker sessions designed for team offsites and kickoff events. Even a short session delivers the fun and team-building impact of improv."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "人前で話すのが苦手な社員でも研修に参加できますか？/ Can staff who are shy about speaking up join the training?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "はい。まずペアで練習してから全員の前で試す流れなので、少しずつ慣れていけます。研修の中で「失敗したら笑って次へ進む」練習もするため、話すのが得意でない方も参加しやすい研修です。 Yes. People practice in pairs first and then try it in front of the group, so they get used to it step by step. We also practice laughing off mistakes and moving on, which makes the session easier to join for people who don't like speaking up."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "研修内容を自社の課題に合わせてカスタマイズできますか？/ Can you tailor the training to our team's challenges?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "はい。事前のヒアリングで「会議で意見が出ない」「部署間の連携が弱い」「指摘の言い方がきつくなる」といった課題を伺い、ゲームとロールプレイの場面を貴社の実際の業務に合わせて組み立てます。チームが苦手としている会話の例をご担当者様に事前に教えていただき、ロールプレイの題材にすることもあります。 Yes. Before the workshop we ask about your team's challenges, such as quiet meetings, weak links between departments, or feedback that comes out too harsh, and we build the games and role plays around your real work situations. We may also ask your organizer for examples of conversations your team finds hard and use them as role-play material."
           }
         }
       ]

@@ -5,7 +5,7 @@
       "@type": "WebPage",
       "@id": "https://www.piratesoftokyobay.com/guests#webpage",
       "name": "Guest Performers | Pirates of Tokyo Bay",
-      "description": "2010年から世界中のインプロパフォーマーが恵比寿のステージに参加。International improv guest performers who have joined Pirates of Tokyo Bay on stage in Ebisu, Tokyo since 2010.",
+      "description": "2010年から、東京のお笑い芸人やインプロバイザー、海外のインプロ劇場のメンバーが恵比寿のステージに参加。Comedians and improvisers from Tokyo and improv performers from around the world who have joined Pirates of Tokyo Bay on stage in Ebisu, Tokyo since 2010.",
       "url": "https://www.piratesoftokyobay.com/guests",
       "isPartOf": {
         "@type": "WebSite",

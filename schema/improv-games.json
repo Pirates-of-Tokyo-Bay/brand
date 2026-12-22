@@ -1,0 +1,261 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://www.piratesoftokyobay.com/improv-games#webpage",
+      "url": "https://www.piratesoftokyobay.com/improv-games",
+      "name": "インプロゲーム図鑑 / Improv Games Guide",
+      "description": "研修やアイスブレイクにも使えるインプロゲームを、ルールつきで日本語と英語で紹介。恵比寿の1ドリンク付ショーで実際に見られます。 Improv games explained in English & Japanese. See them live in Ebisu, 1st drink free.",
+      "inLanguage": [
+        "ja",
+        "en"
+      ],
+      "mainEntity": {
+        "@id": "https://www.piratesoftokyobay.com/improv-games#games"
+      },
+      "publisher": {
+        "@id": "https://www.piratesoftokyobay.com/#organization"
+      },
+      "breadcrumb": {
+        "@id": "https://www.piratesoftokyobay.com/improv-games#breadcrumb"
+      }
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://www.piratesoftokyobay.com/improv-games#games",
+      "name": "インプロゲーム図鑑 / Improv Games Guide",
+      "numberOfItems": 35,
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "ジップ・ザップ・ゾップ / Zip Zap Zop",
+          "description": "全員で輪になり、1人が誰かに手を向けて「ジップ！」。受けた人は別の誰かに「ザップ！」、その次は「ゾップ！」と、順番を守ってエネルギーを回します。テンポを上げても、間違えずに回し続けられるかが勝負。間違えたら、みんなで笑って再スタートです。 Stand in a circle. One person points to someone and says \"Zip!\" That person passes it on with \"Zap!\", the next with \"Zop!\", always in that order. Speed it up and see how long the group can keep it going. When someone slips, everyone laughs and you start again."
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "一語物語 / One-Word Story",
+          "description": "輪になって、1人1語ずつ言葉をつなげ、みんなで1つの物語をつくります。自分の考えた展開にこだわらず、前の人の言葉を受け取ることがコツ。インプロの「聞く力」をいちばん鍛えられるゲームのひとつです。 In a circle, the group tells one story with each person adding a single word. The trick is to accept the word before yours instead of steering toward your own plan. It is one of the best games for the listening that improv runs on."
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "イエス・アンド企画会議 / \"Yes, And\" Party Planning",
+          "description": "グループで架空のパーティーを企画します。まずは全員が「でも…」で相手の案に返すバージョン、次に「いいね、しかも…」でアイデアを足していくバージョンを試します。同じメンバーなのに、会議の空気がまるで変わるのを体感できます。 The group plans an imaginary party. First, everyone answers each idea with \"Yes, but...\" Then run it again with \"Yes, and...\", adding to each idea instead. Same people, a completely different meeting, and everyone feels the difference."
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "ミラー / Mirror",
+          "description": "2人で向かい合い、1人がゆっくり動き、もう1人が鏡のようにそのまま真似します。途中でリーダーを交代し、最後は「どちらがリードしているのかわからない」状態を目指します。言葉はいりません。 Two people face each other. One moves slowly and the other copies like a mirror. Swap leaders partway through, and aim for the point where nobody can tell who is leading. No words needed."
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "name": "サウンド・アンド・ムーブメント / Sound and Movement",
+          "description": "輪になり、1人が好きな音と動きを出します。全員でそれを真似したら、次の人が新しい音と動きを出して回していきます。体も声もほぐれて、恥ずかしさが一気に消えるウォームアップです。 In a circle, one person makes a sound with a movement and everyone copies it. Then the next person invents a new one. It loosens up the body and the voice and gets rid of self-consciousness fast."
+        },
+        {
+          "@type": "ListItem",
+          "position": 6,
+          "name": "ブラインド・フリーズタグ / Blind Freeze Tag",
+          "description": "2人の演者がシーンを演じ、ホストが笛を吹くと、2人はその場の姿勢のままフリーズします。バックラインには、舞台に背を向けてシーンを見ていない演者が1人。その演者が振り返り、止まっている2人のうち1人の肩をタッチして入れ替わり、そのポーズからまったく新しいシーンを始めます。次の笛で、また新しいポーズからやり直しです。 Two performers play a scene until the host blows a whistle and they freeze in place. A performer on the backline has been facing away the whole time, so they have no idea what was happening. They turn around, tap out one of the frozen players, and start a brand-new scene from that exact pose. The next whistle freezes everyone again."
+        },
+        {
+          "@type": "ListItem",
+          "position": 7,
+          "name": "Ay Yah Yah",
+          "description": "パイレーツ・オリジナルのオープニングソング。お客様からもらったお題をもとに、4人から6人のシンガーがその場で歌い上げ、ショーの幕を開けます。 Our own opening song. Four to six singers take an audience suggestion and turn it into a song on the spot to open the show."
+        },
+        {
+          "@type": "ListItem",
+          "position": 8,
+          "name": "フォロー・ザ・リーバー / Follow the Leaver",
+          "description": "演者がシーンから退場するとき、客席のみなさんが「ウーシュ！」と叫びます。するとシーンは、退場したキャラクターが向かった場所へついていきます。「車にカバンを取りに行ってくる」と言って退場したら、「ウーシュ！」の声で振り返り、今度は車の前から登場。普通の舞台なら袖に消えたキャラクターはそこで見えなくなりますが、このゲームでは行き先まで追いかけます。 When a performer walks off, the audience yells \"Whoosh!\" and the scene follows that character to wherever they said they were going. If they leave saying \"I'm going out to my car to get my purse,\" the whoosh turns them around and they come back on stage, now at their car. In normal theater, a character who exits into the wings is gone. In this game, we go with them."
+        },
+        {
+          "@type": "ListItem",
+          "position": 9,
+          "name": "フーズ・ライン / Whose Line",
+          "description": "演者が会場の外にいる間に、お客様からセリフや動きのアイデアを集めて、紙に書いておきます。戻ってきた演者はシーンを演じながら、ときどき紙を拾い、そこに書かれたセリフや動きをその場でシーンに取り入れます。 While the performers are out of the room, we collect lines and actions from the audience and write them on strips of paper. The performers come back, play a scene, and every so often pick up a strip and work whatever is on it into the scene."
+        },
+        {
+          "@type": "ListItem",
+          "position": 10,
+          "name": "ラップ・ティンダー / Rap Tinder",
+          "description": "次々と出てくる写真やセルフィーを見ながら、マッチングアプリで右にスワイプするか左にスワイプするかを決めるように、その人についてラップします。ビートはパイレーツ・オリジナルです。 Selfies and photos come up one after another, and the cast raps about each one as if deciding whether to swipe right or left on a Tinder date, all to our own custom beat."
+        },
+        {
+          "@type": "ListItem",
+          "position": 11,
+          "name": "ワン・シング / 1 Thing",
+          "description": "まずアクティビティ（例：ボウリング）を決め、それに関係する3つのものを、お客様からもらったまったく関係ないものに置き換えます。たとえば、ピンはペンギン、ボールはタコ、レーンは溶岩。当てる役には内緒です。ほかの演者がデタラメ語だけでそのシーンを演じ、当てる役はアクティビティと3つの置き換えを推理します。 First comes an activity, say bowling. Then three things that go with it are swapped for unrelated things from the audience: the pins become penguins, the ball an octopus, the lane lava. The guesser knows none of this. The other performers act it out in gibberish, and the guesser has to work out the activity and all three swaps."
+        },
+        {
+          "@type": "ListItem",
+          "position": 12,
+          "name": "ピンポン・バラード / Ping Pong Ballad",
+          "description": "2人のシンガーが、ステージに座ったお客様1人（希望者）に向けてデュエットします。お客様が右を向けば右のシンガーが、左を向けば左のシンガーが歌う番。お客様の首の動きひとつで、バラードの行方が決まります。 Two singers perform a ballad duet to one audience member (a volunteer) seated on stage. Whichever singer the guest looks at, right or left, has to sing. One turn of the head decides where the song goes."
+        },
+        {
+          "@type": "ListItem",
+          "position": 13,
+          "name": "トースター / Toaster",
+          "description": "5人から6人の演者が椅子に座ってスタンバイ。お題（例：「秋」）をもらったら、ホストがベルを鳴らすたびに、演者は立ち上がって演じるか、座ったままでいるかを自分で決めます。前と同じ組み合わせの演者が立てば、そのシーンの続きに戻ります。6人いれば組み合わせはほぼ無限大。ベルが鳴るたびに、まったく違うシーンが飛び出します。 Five or six performers sit on stage with one suggestion, such as \"autumn.\" Every time the host rings the bell, each performer decides whether to stand up and play or stay seated. If the same group stands up again, they go back to their earlier scene. With six performers the combinations are almost endless, and every bell can bring a completely different scene."
+        },
+        {
+          "@type": "ListItem",
+          "position": 14,
+          "name": "パン・レフト／ライト / Pan Left, Pan Right",
+          "description": "舞台の上に、いくつかのシーンが横に並んでスタンバイ。ホストが「パン・レフト！」「パン・ライト！」と叫ぶたびに、カメラが切り替わるように演じる組が交代します。切り替えが速くなるほど、演者は話の続きを覚えておくのに必死です。 Several scenes line up across the stage. Every time the host calls \"Pan left!\" or \"Pan right!\", the camera swings and a different scene takes over. The faster the switches, the harder the cast works to remember where each story left off."
+        },
+        {
+          "@type": "ListItem",
+          "position": 15,
+          "name": "ジャンル・リプレイ / Genre Replay",
+          "description": "まずは短いシーンを普通に演じます。そのあと、お客様が選んだジャンル（ホラー、ミュージカル、時代劇など）で、同じシーンを何度もやり直します。筋は同じなのに、ジャンルが変わるだけでまったく別の物語に。 The cast plays a short scene straight, then replays the same scene in genres the audience picks: horror, musical, samurai drama and more. Same plot, completely different story."
+        },
+        {
+          "@type": "ListItem",
+          "position": 16,
+          "name": "質問だけ / Only Questions",
+          "description": "セリフはすべて疑問文でなければいけません。質問以外を言ってしまったり、詰まったりしたら次の演者と交代。簡単そうに見えて、やってみるとかなり難しいゲームです。 Every line has to be a question. Say anything else, or hesitate too long, and the next player takes your place. It sounds easy until you try it."
+        },
+        {
+          "@type": "ListItem",
+          "position": 17,
+          "name": "ABC / ABCs",
+          "description": "最初のセリフはA、次のセリフはB、その次はC…と、セリフの頭文字がアルファベット順になるシーン。物語を進めながら、Zまでたどり着けるか。日本語なら「あ・い・う・え・お」順でも遊べます。 The first line starts with A, the next with B, then C, and so on. Can the cast tell a story and make it all the way to Z? In Japanese, you can play it in a-i-u-e-o syllable order instead."
+        },
+        {
+          "@type": "ListItem",
+          "position": 18,
+          "name": "チェーン・マーダー・ミステリー / Chain Murder Mystery",
+          "description": "伝言ゲームのジェスチャー版です。最初の演者は、お客様が決めた「職業」「場所」「凶器」を、次の演者にジェスチャーとデタラメ語だけで伝えます。普通の言葉は禁止。1人伝わるごとに少しずつずれていき、最後に全員が答えを発表します。 Charades meets the telephone game. The first performer passes an audience-chosen job, location and murder weapon to the next performer using only gestures and gibberish, never real words. Each handoff drifts a little further, and at the end everyone reveals what they think they were acting out."
+        },
+        {
+          "@type": "ListItem",
+          "position": 19,
+          "name": "ディズニー・イン・ア・ミニット / Disney in a Minute",
+          "description": "お客様が選んだディズニー映画を、たった1分で最初から最後まで演じきります。名場面を詰め込もうとするほど、どんどん大変なことに。 The cast performs an entire Disney movie, chosen by the audience, from start to finish in one minute. The more famous scenes they try to cram in, the wilder it gets."
+        },
+        {
+          "@type": "ListItem",
+          "position": 20,
+          "name": "ピラーズ / Pillars",
+          "description": "客席から参加してくださるお客様2人（希望者のみ）が、シーンの「柱」として舞台に立ちます。演者に肩をタッチされたら、セリフの続きになる言葉をひとつ言うだけ。その一言で、シーンの行方が決まります。 Two audience volunteers (only if they want to) stand on stage as the \"pillars\" of the scene. When a performer taps one on the shoulder, the volunteer says one word to finish the line, and that word decides where the scene goes."
+        },
+        {
+          "@type": "ListItem",
+          "position": 21,
+          "name": "記者会見 / Press Conference",
+          "description": "1人の演者が、自分が誰なのかを知らないまま記者会見に登場します。正体は、その演者が会場の外にいる間にお客様が決めた人物。記者役から飛んでくる質問をヒントに、正体を当てられるか。 One performer walks into a press conference without knowing who they are. While they were out of the room, the audience chose their identity. They have to work it out from the questions the reporters fire at them."
+        },
+        {
+          "@type": "ListItem",
+          "position": 22,
+          "name": "ドクター・ノウ・イット・オール / Dr. Know It All",
+          "description": "数人の演者が並んで1人の「なんでも知っている博士」になり、お客様からの質問に1人1語ずつ答えていきます。全員の頭がひとつにならないと、答えはどこへ行くかわかりません。 A row of performers becomes one all-knowing expert and answers audience questions one word each. Unless their heads work as one, nobody knows where the answer will end up."
+        },
+        {
+          "@type": "ListItem",
+          "position": 23,
+          "name": "ディン / Ding (New Choice)",
+          "description": "シーンの途中でホストがベルを鳴らすと（ディン！）、演者は直前のセリフや動きを別のものに言い直さなければいけません。ベルが鳴るたびに、話がとんでもない方向へ転がっていきます。 Whenever the host rings the bell (ding!), the performer has to replace their last line or action with something new. Every ding sends the story somewhere stranger."
+        },
+        {
+          "@type": "ListItem",
+          "position": 24,
+          "name": "ファーストライン・ラストライン / First Line, Last Line",
+          "description": "お客様から「最初のセリフ」と「最後のセリフ」をもらい、その2つをつなぐシーンを即興でつくります。かけ離れた2つのセリフが、きれいにつながる瞬間は必見です。 The audience supplies the first line and the last line, and the cast improvises a scene that gets from one to the other. Watch for the moment two unrelated lines suddenly click together."
+        },
+        {
+          "@type": "ListItem",
+          "position": 25,
+          "name": "デーティング・ゲーム / Dating Game",
+          "description": "出場者が3人の候補者に質問して、デートの相手を選ぶ恋愛番組のパロディ。ただし候補者は、お客様が決めた秘密の正体（有名人、動物、職業など）を演じています。出場者は質問の答えから、その正体を当てます。 A parody of a dating show. A contestant interviews three bachelors to pick a date, but each bachelor is secretly playing an identity the audience chose: a celebrity, an animal, a job. The contestant has to guess who they really are."
+        },
+        {
+          "@type": "ListItem",
+          "position": 26,
+          "name": "サウンドエフェクト / Sound FX",
+          "description": "2人の演者がシーンを演じ、ドアの音も足音も、効果音はすべて客席から参加してくださるお客様が声でつけます。演者は、どんな音が来てもそれに合わせて演じなければいけません。 Two performers play a scene while audience members provide every sound effect with their voices, from creaking doors to footsteps. Whatever noise comes, the performers have to make it fit."
+        },
+        {
+          "@type": "ListItem",
+          "position": 27,
+          "name": "デイ・イン・ザ・ライフ / Day in the Life",
+          "description": "ホストが客席のお客様1人に、その日（または最近の1日）の出来事をインタビューします。キャストはその話をもとに、お客様の1日をドラマチックに再現します。 The host interviews one audience member about their day, or a recent one, and the cast turns it into a dramatic re-enactment."
+        },
+        {
+          "@type": "ListItem",
+          "position": 28,
+          "name": "エモーショナル・ゾーン / Emotional Zones",
+          "description": "舞台をいくつかのゾーンに分け、それぞれに「怒り」「悲しみ」「恋」などの感情を割り当てます。演者は自分が立っているゾーンの感情になりきって演じるので、一歩動くだけでキャラクターががらりと変わります。 The stage is split into zones, each with an emotion such as anger, sadness or love. Performers take on the emotion of whatever zone they are standing in, so one step can flip a character completely."
+        },
+        {
+          "@type": "ListItem",
+          "position": 29,
+          "name": "マリオネット / Marionettes",
+          "description": "人形役の演者は、自分では体を動かせません。腕も足も操り手が動かしたとおりにしか動けないので、どんなポーズになっても、セリフでつじつまを合わせていきます。 The puppet performers cannot move on their own. Their arms and legs go wherever their puppeteers put them, and they have to make the dialogue fit whatever pose they end up in."
+        },
+        {
+          "@type": "ListItem",
+          "position": 30,
+          "name": "羅生門 / Rashomon",
+          "description": "1つのシーンを演じたあと、登場人物それぞれの視点から、同じ出来事をもう一度演じます。名前の由来は黒澤明監督の映画『羅生門』。人によって「真実」がこんなに違うとは。 After a scene is played once, the cast replays the same events from each character's point of view. The game is named after Akira Kurosawa's film Rashomon, and every version of \"the truth\" comes out different."
+        },
+        {
+          "@type": "ListItem",
+          "position": 31,
+          "name": "レイト・フォー・ワーク / Late for Work",
+          "description": "遅刻した社員が、上司に言い訳をします。ただし本人は遅刻の理由を知りません。理由を決めたのはお客様です。上司の背後で同僚がジェスチャーで必死に伝え、社員はそれを読み取りながら言い訳を組み立てます。 An employee arrives late and has to explain why to the boss, but only the audience knows the real reason. Behind the boss's back, a coworker acts it out in mime, and the employee has to read the clues and build the excuse on the fly."
+        },
+        {
+          "@type": "ListItem",
+          "position": 32,
+          "name": "エントランス・アンド・エグジット / Entrances and Exits",
+          "description": "演者1人ずつに、お客様から言葉がひとつ割り当てられます。シーンの中でその言葉が出るたびに、その演者は舞台に出るか、退場しなければいけません。仲間がわざと言葉を言い始めると、もう大混乱です。 Each performer gets a word from the audience. Whenever their word is said in the scene, that performer has to enter or leave the stage. Once their castmates start saying it on purpose, chaos follows."
+        },
+        {
+          "@type": "ListItem",
+          "position": 33,
+          "name": "ワード・ディテクティブ / Word Detective",
+          "description": "2人ずつ2チームで対戦します。演者が会場の外にいる間に、お客様が各チームに秘密の言葉を3つずつ決めます。各チームは約90秒のシーンの中で、自分たちの言葉を言うたびに1点。最後に相手チームが言葉を当てると、当てられた言葉は0点になります。 Two teams of about two performers each. While they are out of the room, the audience picks 3 secret words for each team. Each team plays a scene of about 90 seconds and scores a point every time it slips in one of its words. At the end the other team guesses the words, and any word they guess scores zero."
+        },
+        {
+          "@type": "ListItem",
+          "position": 34,
+          "name": "シーンズ・フロム・ア・ハット / Scenes from a Hat",
+          "description": "お客様が紙に書いたお題を帽子に集め、ホストが1枚ずつ引いて読み上げます。演者はそのお題で、短いシーンを次々と演じていきます。 Audience members write ideas on slips of paper that go into a hat. The host draws them one at a time, and the cast jumps into a quick scene for each."
+        },
+        {
+          "@type": "ListItem",
+          "position": 35,
+          "name": "サンク・ゴッド・ユーアー・ヒア / Thank God You're Here",
+          "description": "何も知らされていない演者が扉を開けると、「来てくれてよかった！」と迎えられます。自分が誰で、何を期待されているのかを、周りのセリフからその場で読み取って演じきります。 A performer walks through a door knowing nothing and is greeted with \"Thank God you're here!\" They have to work out who they are and what everyone expects of them from the other characters' lines, on the spot."
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.piratesoftokyobay.com/improv-games#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "ホーム / Home",
+          "item": "https://www.piratesoftokyobay.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "インプロゲーム図鑑 / Improv Games Guide",
+          "item": "https://www.piratesoftokyobay.com/improv-games"
+        }
+      ]
+    }
+  ]
+}

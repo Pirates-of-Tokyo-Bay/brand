@@ -1,0 +1,437 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://www.piratesoftokyobay.com/improv-glossary#webpage",
+      "url": "https://www.piratesoftokyobay.com/improv-glossary",
+      "name": "インプロ用語集 / Improv Glossary",
+      "description": "イエス・アンド、ジブリッシュ、ショートフォームなど、インプロの用語を日本語と英語で解説。恵比寿の1ドリンク付ショーで実際に見られます。 Improv terms in English & Japanese. See them live in Ebisu, 1st drink free.",
+      "inLanguage": [
+        "ja",
+        "en"
+      ],
+      "mainEntity": {
+        "@id": "https://www.piratesoftokyobay.com/improv-glossary#glossary"
+      },
+      "publisher": {
+        "@id": "https://www.piratesoftokyobay.com/#organization"
+      },
+      "breadcrumb": {
+        "@id": "https://www.piratesoftokyobay.com/improv-glossary#breadcrumb"
+      }
+    },
+    {
+      "@type": "DefinedTermSet",
+      "@id": "https://www.piratesoftokyobay.com/improv-glossary#glossary",
+      "name": "インプロ用語集 / Improv Glossary",
+      "inLanguage": [
+        "ja",
+        "en"
+      ],
+      "publisher": {
+        "@id": "https://www.piratesoftokyobay.com/#organization"
+      },
+      "hasDefinedTerm": [
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://www.piratesoftokyobay.com/improv-glossary#improv",
+          "name": "Improv",
+          "alternateName": "インプロ（即興）",
+          "description": "台本も打ち合わせもなしに、その場で生まれたアイデアからシーンや物語をつくる演劇・コメディのこと。イギリスなどでは「Impro」とも呼ばれます。 Theatre or comedy made up on the spot, with no script and no planning, from ideas that appear in the moment. Also called \"impro,\" especially in the UK.",
+          "inDefinedTermSet": {
+            "@id": "https://www.piratesoftokyobay.com/improv-glossary#glossary"
+          }
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://www.piratesoftokyobay.com/improv-glossary#ad-lib",
+          "name": "Ad-lib",
+          "alternateName": "アドリブ",
+          "description": "台本のあるお芝居やライブの中で、台本にないセリフや動きをその場で入れること。インプロとの違いは、インプロにはそもそも台本がなく、最初から最後までをその場でつくることです。 Adding a line or action that is not in the script during a scripted performance. Improv is different: there is no script at all, and the whole scene is made up on the spot.",
+          "inDefinedTermSet": {
+            "@id": "https://www.piratesoftokyobay.com/improv-glossary#glossary"
+          }
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://www.piratesoftokyobay.com/improv-glossary#yes-and",
+          "name": "Yes, And",
+          "alternateName": "イエス・アンド",
+          "description": "相手のアイデアを受け入れ（イエス）、そこに自分のアイデアを足していく（アンド）、インプロのいちばん大切な考え方です。会議やチーム研修でもよく使われます。 The most important idea in improv: accept what your scene partner offers (\"yes\") and add something of your own (\"and\"). It is also widely used in meetings and team training.",
+          "inDefinedTermSet": {
+            "@id": "https://www.piratesoftokyobay.com/improv-glossary#glossary"
+          }
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://www.piratesoftokyobay.com/improv-glossary#offer",
+          "name": "Offer",
+          "alternateName": "オファー",
+          "description": "セリフ、動き、表情、効果音など、シーンの中で相手が乗っかれる情報すべてのこと。 Anything in a scene that a partner can build on: a line, a gesture, a facial expression, even a sound effect.",
+          "inDefinedTermSet": {
+            "@id": "https://www.piratesoftokyobay.com/improv-glossary#glossary"
+          }
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://www.piratesoftokyobay.com/improv-glossary#accept",
+          "name": "Accept",
+          "alternateName": "アクセプト",
+          "description": "相手のオファーを、シーンの中の「本当のこと」として受け入れること。 Treating a partner's offer as true in the world of the scene.",
+          "inDefinedTermSet": {
+            "@id": "https://www.piratesoftokyobay.com/improv-glossary#glossary"
+          }
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://www.piratesoftokyobay.com/improv-glossary#block",
+          "name": "Block",
+          "alternateName": "ブロック",
+          "description": "相手のオファーを否定して、シーンの現実を壊してしまうこと。たとえば「先生、遅刻してすみません！」に「先生？ここはラーメン屋ですよ」と返すと、相手がつくった設定が消えてしまいます。 Rejecting a partner's offer so the reality of the scene falls apart. If your partner says \"Sorry I'm late, Professor!\" and you answer \"Professor? This is a ramen shop,\" the world they built disappears.",
+          "inDefinedTermSet": {
+            "@id": "https://www.piratesoftokyobay.com/improv-glossary#glossary"
+          }
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://www.piratesoftokyobay.com/improv-glossary#justify",
+          "name": "Justify",
+          "alternateName": "ジャスティファイ",
+          "description": "言い間違いや予想外の展開にも理由をつけて、シーンの一部にしてしまうこと。インプロでは、失敗がその夜いちばんの笑いになることもあります。 Giving a reason for a mistake or a surprise so it becomes part of the scene. In improv, the slip-up is sometimes the biggest laugh of the night.",
+          "inDefinedTermSet": {
+            "@id": "https://www.piratesoftokyobay.com/improv-glossary#glossary"
+          }
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://www.piratesoftokyobay.com/improv-glossary#commit",
+          "name": "Commit",
+          "alternateName": "コミット",
+          "description": "選んだキャラクターやアイデアを迷わず信じて、全力で演じきること。 Believing fully in the character or idea you chose and playing it all the way.",
+          "inDefinedTermSet": {
+            "@id": "https://www.piratesoftokyobay.com/improv-glossary#glossary"
+          }
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://www.piratesoftokyobay.com/improv-glossary#suggestion",
+          "name": "Suggestion",
+          "alternateName": "お題",
+          "description": "ショーの中で客席からもらう言葉、場所、職業などのアイデア。私たちのショーでは、お題は日本語でも英語でもOKです。 An idea from the audience, such as a word, a place or a job, that the cast uses to start a scene. At our shows you can call out suggestions in Japanese or English.",
+          "inDefinedTermSet": {
+            "@id": "https://www.piratesoftokyobay.com/improv-glossary#glossary"
+          }
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://www.piratesoftokyobay.com/improv-glossary#scene",
+          "name": "Scene",
+          "alternateName": "シーン",
+          "description": "登場人物、場所、出来事がそろった、ひとつの場面。インプロのショーは、このシーンの積み重ねでできています。 One self-contained moment with characters, a place and something happening. An improv show is built from scenes.",
+          "inDefinedTermSet": {
+            "@id": "https://www.piratesoftokyobay.com/improv-glossary#glossary"
+          }
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://www.piratesoftokyobay.com/improv-glossary#character",
+          "name": "Character",
+          "alternateName": "キャラクター",
+          "description": "演者がその場で演じる人物。話し方、姿勢、性格、欲しいものなどで、一瞬で形づくります。 The person a performer plays, built in seconds from a voice, a posture, a personality and what they want.",
+          "inDefinedTermSet": {
+            "@id": "https://www.piratesoftokyobay.com/improv-glossary#glossary"
+          }
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://www.piratesoftokyobay.com/improv-glossary#relationship",
+          "name": "Relationship",
+          "alternateName": "関係性",
+          "description": "登場人物どうしのつながり。親子、上司と部下、元恋人など。関係性が早く決まるほど、シーンは動き出しやすくなります。 How the characters are connected: parent and child, boss and employee, ex-partners. The sooner the relationship is clear, the faster the scene takes off.",
+          "inDefinedTermSet": {
+            "@id": "https://www.piratesoftokyobay.com/improv-glossary#glossary"
+          }
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://www.piratesoftokyobay.com/improv-glossary#status",
+          "name": "Status",
+          "alternateName": "ステータス",
+          "description": "登場人物どうしの力関係や立場の高さ。キース・ジョンストンが広めた考え方で、高い・低いが入れ替わる瞬間に笑いが生まれます。 The balance of power between characters. Keith Johnstone made the idea famous, and many laughs come from the moment high and low status swap.",
+          "inDefinedTermSet": {
+            "@id": "https://www.piratesoftokyobay.com/improv-glossary#glossary"
+          }
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://www.piratesoftokyobay.com/improv-glossary#who-what-where",
+          "name": "Who, What, Where",
+          "alternateName": "フー・ワット・ウェア",
+          "description": "誰が、何を、どこでしているか。シーンの最初に見せたい3つの基本情報です。 Who the characters are, what they are doing and where they are: the three things to show early in a scene.",
+          "inDefinedTermSet": {
+            "@id": "https://www.piratesoftokyobay.com/improv-glossary#glossary"
+          }
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://www.piratesoftokyobay.com/improv-glossary#platform",
+          "name": "Platform",
+          "alternateName": "プラットフォーム",
+          "description": "フー・ワット・ウェアがそろった、シーンの「土台」。土台が安定すると、そのあとの展開を思いきり楽しめます。 The base of a scene once the who, what and where are set. A solid platform frees everyone to take bigger risks.",
+          "inDefinedTermSet": {
+            "@id": "https://www.piratesoftokyobay.com/improv-glossary#glossary"
+          }
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://www.piratesoftokyobay.com/improv-glossary#endowment",
+          "name": "Endowment",
+          "alternateName": "エンダウメント",
+          "description": "相手のキャラクターに、特徴、感情、職業などを与えること。「また寝坊したの、お兄ちゃん？」の一言で、相手は寝坊ぐせのある兄になります。 Giving your partner's character a trait, a feeling or a job. \"Overslept again, big brother?\" instantly makes your partner an older brother who oversleeps.",
+          "inDefinedTermSet": {
+            "@id": "https://www.piratesoftokyobay.com/improv-glossary#glossary"
+          }
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://www.piratesoftokyobay.com/improv-glossary#game-of-the-scene",
+          "name": "Game of the Scene",
+          "alternateName": "ゲーム・オブ・ザ・シーン",
+          "description": "シーンの中で見つかった「おもしろいパターン」のこと。見つけたら繰り返し、少しずつ大きくしていきます。 The funny pattern that shows up in a scene. Once the cast finds it, they repeat it and make it bigger.",
+          "inDefinedTermSet": {
+            "@id": "https://www.piratesoftokyobay.com/improv-glossary#glossary"
+          }
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://www.piratesoftokyobay.com/improv-glossary#heightening",
+          "name": "Heightening",
+          "alternateName": "エスカレート",
+          "description": "パターンや感情、状況を、一段ずつ大きく、極端にしていくこと。 Raising a pattern, an emotion or a situation one step at a time until it reaches the extreme.",
+          "inDefinedTermSet": {
+            "@id": "https://www.piratesoftokyobay.com/improv-glossary#glossary"
+          }
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://www.piratesoftokyobay.com/improv-glossary#callback",
+          "name": "Callback",
+          "alternateName": "コールバック",
+          "description": "前に出てきたセリフやネタを、あとのシーンでもう一度登場させること。客席がいちばん盛り上がる瞬間のひとつです。 Bringing back a line or an idea from earlier in the show. It is one of the moments audiences love most.",
+          "inDefinedTermSet": {
+            "@id": "https://www.piratesoftokyobay.com/improv-glossary#glossary"
+          }
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://www.piratesoftokyobay.com/improv-glossary#group-mind",
+          "name": "Group Mind",
+          "alternateName": "グループマインド",
+          "description": "演者全員が同じ方向を感じ取り、言葉を交わさなくても息が合っている状態。 When the whole cast senses the same direction and moves together without needing to discuss it.",
+          "inDefinedTermSet": {
+            "@id": "https://www.piratesoftokyobay.com/improv-glossary#glossary"
+          }
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://www.piratesoftokyobay.com/improv-glossary#short-form",
+          "name": "Short Form",
+          "alternateName": "ショートフォーム",
+          "description": "短いゲームを次々と上演する形式。テレビ番組「Whose Line Is It Anyway?」で有名になりました。私たちの毎月のショーも、ショートフォームのゲームが中心です。 A show made of short games, one after another, made famous by the TV show \"Whose Line Is It Anyway?\" Our monthly show is mostly short-form games.",
+          "inDefinedTermSet": {
+            "@id": "https://www.piratesoftokyobay.com/improv-glossary#glossary"
+          }
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://www.piratesoftokyobay.com/improv-glossary#long-form",
+          "name": "Long Form",
+          "alternateName": "ロングフォーム",
+          "description": "ひとつのお題から、つながりのある長いシーンや物語を即興で演じる形式。 A format where one suggestion grows into a long set of connected scenes or a full story.",
+          "inDefinedTermSet": {
+            "@id": "https://www.piratesoftokyobay.com/improv-glossary#glossary"
+          }
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://www.piratesoftokyobay.com/improv-glossary#harold",
+          "name": "Harold",
+          "alternateName": "ハロルド",
+          "description": "デル・クローズが考案し、シカゴで広まったロングフォームの代表的な形式。複数のシーンとグループゲームが、最後にひとつにつながっていきます。 The best-known long form, developed by Del Close and made popular in Chicago. Several scenes and group games run side by side and tie together at the end.",
+          "inDefinedTermSet": {
+            "@id": "https://www.piratesoftokyobay.com/improv-glossary#glossary"
+          }
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://www.piratesoftokyobay.com/improv-glossary#theatresports",
+          "name": "Theatresports",
+          "alternateName": "シアタースポーツ",
+          "description": "キース・ジョンストンが考案した、チーム対抗でインプロの腕を競う形式。審査員や観客が点数をつけます。 A format invented by Keith Johnstone where teams compete at improv while judges or the audience keep score.",
+          "inDefinedTermSet": {
+            "@id": "https://www.piratesoftokyobay.com/improv-glossary#glossary"
+          }
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://www.piratesoftokyobay.com/improv-glossary#improv-game",
+          "name": "Improv Game",
+          "alternateName": "インプロゲーム",
+          "description": "ルールが決まったインプロの遊び方。ショーの演目にも、練習やアイスブレイクにも使われます。 An improv exercise with set rules. Games are used as show pieces, in rehearsals and as icebreakers.",
+          "inDefinedTermSet": {
+            "@id": "https://www.piratesoftokyobay.com/improv-glossary#glossary"
+          }
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://www.piratesoftokyobay.com/improv-glossary#musical-improv",
+          "name": "Musical Improv",
+          "alternateName": "ミュージカル・インプロ",
+          "description": "歌もメロディもその場でつくるインプロ。ピアニストやミュージシャンも即興で演奏します。 Improv where the songs are invented on the spot too, with a pianist or band improvising the music.",
+          "inDefinedTermSet": {
+            "@id": "https://www.piratesoftokyobay.com/improv-glossary#glossary"
+          }
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://www.piratesoftokyobay.com/improv-glossary#gibberish",
+          "name": "Gibberish",
+          "alternateName": "ジブリッシュ（デタラメ語）",
+          "description": "意味のないデタラメな言葉だけで演じる技法。言葉がわからなくても気持ちは伝わるので、日本語と英語で上演する私たちのショーでよく使われます。 Performing in made-up nonsense language. Feelings come through even when the words don't, so it is a regular tool at our English and Japanese shows.",
+          "inDefinedTermSet": {
+            "@id": "https://www.piratesoftokyobay.com/improv-glossary#glossary"
+          }
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://www.piratesoftokyobay.com/improv-glossary#pantomime",
+          "name": "Pantomime (Mime)",
+          "alternateName": "パントマイム",
+          "description": "見えない物を、あるかのように体の動きで表現すること。英語では「スペースワーク」とも呼ばれます。 Showing objects that are not there through movement alone. Also called \"space work\" or \"object work.\"",
+          "inDefinedTermSet": {
+            "@id": "https://www.piratesoftokyobay.com/improv-glossary#glossary"
+          }
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://www.piratesoftokyobay.com/improv-glossary#jam",
+          "name": "Jam",
+          "alternateName": "ジャム",
+          "description": "経験者が自由に集まって即興を楽しむ、練習とショーの中間のような場。 An informal session where improvisers drop in and play together, somewhere between a rehearsal and a show.",
+          "inDefinedTermSet": {
+            "@id": "https://www.piratesoftokyobay.com/improv-glossary#glossary"
+          }
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://www.piratesoftokyobay.com/improv-glossary#warm-up",
+          "name": "Warm-up",
+          "alternateName": "ウォームアップ",
+          "description": "ショーや練習の前に、体と声と頭をほぐす短いゲーム。 Short games before a show or rehearsal to wake up the body, the voice and the mind.",
+          "inDefinedTermSet": {
+            "@id": "https://www.piratesoftokyobay.com/improv-glossary#glossary"
+          }
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://www.piratesoftokyobay.com/improv-glossary#host",
+          "name": "Host (MC)",
+          "alternateName": "ホスト（MC）",
+          "description": "ゲームを紹介し、お題を集め、ショーを進める進行役。 The person who introduces each game, collects suggestions and keeps the show moving.",
+          "inDefinedTermSet": {
+            "@id": "https://www.piratesoftokyobay.com/improv-glossary#glossary"
+          }
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://www.piratesoftokyobay.com/improv-glossary#edit",
+          "name": "Edit",
+          "alternateName": "エディット",
+          "description": "シーンを終わらせたり、次のシーンに切り替えたりすること。照明を落とす、演者が舞台を横切るなど、いろいろな方法があります。 Ending a scene or switching to the next one, for example with a lights cue or a performer running across the stage.",
+          "inDefinedTermSet": {
+            "@id": "https://www.piratesoftokyobay.com/improv-glossary#glossary"
+          }
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://www.piratesoftokyobay.com/improv-glossary#tag-out",
+          "name": "Tag Out",
+          "alternateName": "タグアウト",
+          "description": "舞台の外の演者が、演じている人の肩にタッチして入れ替わること。 A performer taps someone in the scene on the shoulder and takes their place.",
+          "inDefinedTermSet": {
+            "@id": "https://www.piratesoftokyobay.com/improv-glossary#glossary"
+          }
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://www.piratesoftokyobay.com/improv-glossary#freeze",
+          "name": "Freeze",
+          "alternateName": "フリーズ",
+          "description": "「フリーズ！」の合図で、演者がその場の姿勢のまま止まること。止まった形から新しいシーンを始めるゲームが「フリーズタグ」です。 Performers stop dead in their poses when someone calls \"Freeze!\" In Freeze Tag, a new scene starts from that frozen picture.",
+          "inDefinedTermSet": {
+            "@id": "https://www.piratesoftokyobay.com/improv-glossary#glossary"
+          }
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://www.piratesoftokyobay.com/improv-glossary#backline",
+          "name": "Backline",
+          "alternateName": "バックライン",
+          "description": "シーンに出ていない演者が、舞台の後ろに並んで待機する場所。 The line at the back of the stage where performers wait when they are not in the scene.",
+          "inDefinedTermSet": {
+            "@id": "https://www.piratesoftokyobay.com/improv-glossary#glossary"
+          }
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://www.piratesoftokyobay.com/improv-glossary#blackout",
+          "name": "Blackout",
+          "alternateName": "ブラックアウト",
+          "description": "照明を一気に落として、シーンやショーを終わらせること。 Cutting all the lights to end a scene or the show.",
+          "inDefinedTermSet": {
+            "@id": "https://www.piratesoftokyobay.com/improv-glossary#glossary"
+          }
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://www.piratesoftokyobay.com/improv-glossary#notes",
+          "name": "Notes",
+          "alternateName": "ノート（振り返り）",
+          "description": "練習やショーのあとに行う振り返り。よかったこと、次に試すことを共有します。 Feedback after a rehearsal or show: what worked and what to try next time.",
+          "inDefinedTermSet": {
+            "@id": "https://www.piratesoftokyobay.com/improv-glossary#glossary"
+          }
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "https://www.piratesoftokyobay.com/improv-glossary#got-your-back",
+          "name": "Got Your Back",
+          "alternateName": "ついてるから大丈夫",
+          "description": "パイレーツ・オブ・東京湾が大切にしている価値観。舞台の上でも裏でも、仲間を支えるという約束です。くわしくは行動規範のページへ。 One of the values Pirates of Tokyo Bay lives by: we support each other, on stage and off. More on our Code of Conduct page.",
+          "inDefinedTermSet": {
+            "@id": "https://www.piratesoftokyobay.com/improv-glossary#glossary"
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.piratesoftokyobay.com/improv-glossary#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "ホーム / Home",
+          "item": "https://www.piratesoftokyobay.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "インプロ用語集 / Improv Glossary",
+          "item": "https://www.piratesoftokyobay.com/improv-glossary"
+        }
+      ]
+    }
+  ]
+}
