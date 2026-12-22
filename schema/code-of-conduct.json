@@ -1,0 +1,43 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://www.piratesoftokyobay.com/code-of-conduct#webpage",
+      "url": "https://www.piratesoftokyobay.com/code-of-conduct",
+      "name": "行動規範 / Code of Conduct",
+      "description": "恵比寿で日本語と英語の即興コメディを上演するパイレーツ・オブ・東京湾の行動規範。1ドリンク付公演。 Code of conduct of the English & Japanese improv group behind the monthly Ebisu show (1st drink free).",
+      "inLanguage": [
+        "ja",
+        "en"
+      ],
+      "about": {
+        "@id": "https://www.piratesoftokyobay.com/#organization"
+      },
+      "publisher": {
+        "@id": "https://www.piratesoftokyobay.com/#organization"
+      },
+      "breadcrumb": {
+        "@id": "https://www.piratesoftokyobay.com/code-of-conduct#breadcrumb"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.piratesoftokyobay.com/code-of-conduct#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "ホーム / Home",
+          "item": "https://www.piratesoftokyobay.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "行動規範 / Code of Conduct",
+          "item": "https://www.piratesoftokyobay.com/code-of-conduct"
+        }
+      ]
+    }
+  ]
+}

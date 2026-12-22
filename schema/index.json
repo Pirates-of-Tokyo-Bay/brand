@@ -191,7 +191,7 @@
   {
     "slug": "/guests",
     "seoTitle": "ゲストパフォーマー (東京・恵比寿) | Guest Performers | Pirates of Tokyo Bay",
-    "seoDescription": "2010年から世界中のインプロパフォーマーが恵比寿のステージに参加。English & Japanese improv guest performers from around the world at What the Dickens!, Ebisu. 1st drink free!",
+    "seoDescription": "2010年から東京の芸人やインプロバイザー、海外のインプロ劇場のメンバーが出演。English & Japanese improv guests from Tokyo and abroad at What the Dickens!, Ebisu. 1st drink free!",
     "schemaFile": "schema/guests.json",
     "nodeTypes": [
       "BreadcrumbList",
@@ -238,6 +238,38 @@
       "BreadcrumbList",
       "FAQPage",
       "Product"
+    ]
+  },
+  {
+    "slug": "/improv-games",
+    "seoTitle": "インプロゲーム図鑑・アイスブレイクにも | Improv Games Guide | Pirates of Tokyo Bay",
+    "seoDescription": "研修やアイスブレイクにも使えるインプロゲームを、ルールつきで日本語と英語で紹介。恵比寿の1ドリンク付ショーで実際に見られます。 Improv games explained in English & Japanese. See them live in Ebisu, 1st drink free.",
+    "schemaFile": "schema/improv-games.json",
+    "nodeTypes": [
+      "BreadcrumbList",
+      "ItemList",
+      "WebPage"
+    ]
+  },
+  {
+    "slug": "/improv-glossary",
+    "seoTitle": "インプロ用語集 | Improv Glossary in English & Japanese | Pirates of Tokyo Bay",
+    "seoDescription": "イエス・アンド、ジブリッシュ、ショートフォームなど、インプロの用語を日本語と英語で解説。恵比寿の1ドリンク付ショーで実際に見られます。 Improv terms in English & Japanese. See them live in Ebisu, 1st drink free.",
+    "schemaFile": "schema/improv-glossary.json",
+    "nodeTypes": [
+      "BreadcrumbList",
+      "DefinedTermSet",
+      "WebPage"
+    ]
+  },
+  {
+    "slug": "/code-of-conduct",
+    "seoTitle": "行動規範 | Code of Conduct | Pirates of Tokyo Bay",
+    "seoDescription": "恵比寿で日本語と英語の即興コメディを上演するパイレーツ・オブ・東京湾の行動規範。1ドリンク付公演。 Code of conduct of the English & Japanese improv group behind the monthly Ebisu show (1st drink free).",
+    "schemaFile": "schema/code-of-conduct.json",
+    "nodeTypes": [
+      "BreadcrumbList",
+      "WebPage"
     ]
   }
 ]

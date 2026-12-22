@@ -37,6 +37,7 @@ other way around.
 | `auditions-signup.json` | `/auditions-signup` (`/auditions` redirects here) |
 | `blog.json` | `/blog` |
 | `business.json` | `/business` |
+| `code-of-conduct.json` | `/code-of-conduct` |
 | `contact.json` | `/contact` |
 | `faq.json` | `/faq` |
 | `framework.json` | `/framework` |
@@ -44,6 +45,8 @@ other way around.
 | `giftcard.json` | `/giftcard` |
 | `group-management-kit.json` | `/group-management-kit` |
 | `guests.json` | `/guests` |
+| `improv-games.json` | `/improv-games` |
+| `improv-glossary.json` | `/improv-glossary` |
 | `improv-resources.json` | `/improv-resources` |
 | `info.json` | `/info` |
 | `linestamps.json` | `/linestamps` |
