@@ -7,8 +7,8 @@ it without asking. If you need something that is not here, email
 Machine-readable version of these facts: [`brand.json`](brand.json).
 
 The designed 2027 media kit (A4 PDF) is on our site:
-[日本語](https://www.piratesoftokyobay.com/s/potb-media-kit-2027-ja.pdf) /
-[English](https://www.piratesoftokyobay.com/s/potb-media-kit-2027-en.pdf).
+[日本語](https://www.piratesoftokyobay.com/s/pirates-of-tokyo-bay-media-kit-2027-ja.pdf) /
+[English](https://www.piratesoftokyobay.com/s/pirates-of-tokyo-bay-media-kit-2027-en.pdf).
 
 ---
 
