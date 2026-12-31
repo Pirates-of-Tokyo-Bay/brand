@@ -156,7 +156,7 @@ Never link directly to `/tickets`.
 ## Logo and colors / ロゴとカラー
 
 Logo files, favicon and app icon:
-**[Google Drive folder](https://drive.google.com/drive/folders/0B-9s6txnzeMAfmNzYVpVMHkyQ3hKSWFJbFM1T29GRmxZZnZGd193bFRGZVJlUkxuOXEtVGM)**
+**[Google Drive folder](https://drive.google.com/drive/folders/0B-9s6txnzeMAalhfdDJoRU9kSGs?resourcekey=0-UB2YyHoXtKbdDxCbqrXLGw)**
 
 The logotype is custom drawn. The letterforms are based on traditional typefaces
 with subtly contrasted stroke weight, and the "of Tokyo Bay" banner is a nod to
